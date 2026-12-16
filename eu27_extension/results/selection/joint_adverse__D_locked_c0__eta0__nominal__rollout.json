@@ -1,0 +1,20 @@
+{
+  "id": "joint_adverse__D_locked_c0__eta0__nominal__rollout",
+  "stage": "selection",
+  "scenario": "joint_adverse",
+  "programme": "D_locked_c0",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "rollout",
+  "n": 256,
+  "runtime_seconds": 4.079607644001953,
+  "objective": 4.9310058987165934,
+  "qualified_service": 4.9310058987165934,
+  "uniform_service": 4.457609953703703,
+  "salvage": 0.0,
+  "paid": 20.6859375,
+  "free_budget": 0.9140625000000001,
+  "blocked": 4.0800696154974506e-16,
+  "effort": 22.972587144978036,
+  "released": 0.0
+}

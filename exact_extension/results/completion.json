@@ -1,0 +1,9 @@
+{
+  "completed_utc": "2026-12-16T00:27:19.983610+00:00",
+  "elapsed_seconds": 58.82896329600044,
+  "source_sha256": {
+    "settlement_model.py": "c551aa5c7a721160749bbc9f7603e54bd34ea35595624dc0363684380e25015e",
+    "run_experiments.py": "81c6b254756be2a71ebf7901fab9db7027590b7978ff8e43b2b238457c7ea03f"
+  },
+  "all_checks_passed": true
+}

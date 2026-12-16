@@ -1,0 +1,44 @@
+{
+  "conditions": "Final service period; x=(2,2,2), v=(0,0,0), fixed weights; K=1, one additional review-only slot; B=1.2, review cost=0.4; terminal engineering credit cancels.",
+  "weights": [
+    0.18447864730110555,
+    0.36678950791242143,
+    0.448731844786473
+  ],
+  "method": "Enumeration of all review subsets with rational cost comparisons.",
+  "rows": [
+    {
+      "fee": 0.0,
+      "operating_budget": 1.2,
+      "base_value": 0.448731844786473,
+      "expanded_value": 0.8155213526988945,
+      "net_value": 0.3667895079124215,
+      "reviews": 2
+    },
+    {
+      "fee": 0.4,
+      "operating_budget": 0.8,
+      "base_value": 0.448731844786473,
+      "expanded_value": 0.8155213526988945,
+      "net_value": 0.3667895079124215,
+      "reviews": 2
+    },
+    {
+      "fee": 0.8,
+      "operating_budget": 0.4,
+      "base_value": 0.448731844786473,
+      "expanded_value": 0.448731844786473,
+      "net_value": 0.0,
+      "reviews": 1
+    },
+    {
+      "fee": 1.2,
+      "operating_budget": 0.0,
+      "base_value": 0.448731844786473,
+      "expanded_value": 0,
+      "net_value": -0.448731844786473,
+      "reviews": 0
+    }
+  ],
+  "status": "passed"
+}

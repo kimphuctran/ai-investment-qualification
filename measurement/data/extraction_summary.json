@@ -1,0 +1,47 @@
+{
+  "ai_adoption_size_panel_eu27.csv": {
+    "rows": 448,
+    "observed": 448,
+    "missing": 0,
+    "break_flagged": 10,
+    "low_reliability_flagged": 0,
+    "confidential_flagged": 0
+  },
+  "ai_adoption_manufacturing_panel_eu27.csv": {
+    "rows": 112,
+    "observed": 111,
+    "missing": 1,
+    "break_flagged": 2,
+    "low_reliability_flagged": 1,
+    "confidential_flagged": 0
+  },
+  "ai_adoption_activity_panel_eu27.csv": {
+    "rows": 5600,
+    "observed": 4796,
+    "missing": 804,
+    "break_flagged": 102,
+    "low_reliability_flagged": 694,
+    "confidential_flagged": 84
+  },
+  "ai_generative_content_size_2025.csv": {
+    "rows": 112,
+    "observed": 112,
+    "missing": 0,
+    "break_flagged": 2,
+    "low_reliability_flagged": 0,
+    "confidential_flagged": 0
+  },
+  "ai_machine_learning_size_panel_eu27.csv": {
+    "rows": 448,
+    "observed": 448,
+    "missing": 0,
+    "break_flagged": 8,
+    "low_reliability_flagged": 0,
+    "confidential_flagged": 0
+  },
+  "shared_aggregate_crosscheck": "all 112 country-year cells agree exactly",
+  "original_2025_reconciliation": {
+    "rows": 16,
+    "agree_to_1dp": 16
+  }
+}

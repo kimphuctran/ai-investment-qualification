@@ -1,0 +1,20 @@
+{
+  "id": "more_resets__D_locked_c11__eta0__nominal__rollout",
+  "stage": "validation",
+  "scenario": "more_resets",
+  "programme": "D_locked_c11",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "rollout",
+  "n": 4096,
+  "runtime_seconds": 64.23464246799813,
+  "objective": 5.397826451360848,
+  "qualified_service": 5.397826451360848,
+  "uniform_service": 4.949797453703704,
+  "salvage": 0.0,
+  "paid": 21.01416015625,
+  "free_budget": 0.5858398437500001,
+  "blocked": 1.1440501324067043e-16,
+  "effort": 21.034891291303282,
+  "released": 0.0
+}

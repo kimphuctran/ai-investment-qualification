@@ -1,0 +1,29 @@
+{
+  "id": "joint_adverse__D_K3_base__p8__nominal",
+  "stage": "capacity",
+  "scenario": "joint_adverse",
+  "programme": {
+    "id": "D_K3_base",
+    "capital": "direct",
+    "settlement": "locked",
+    "capacity_cost": 0,
+    "extra_review_slots": 0,
+    "shared_slots": 3,
+    "gross_budget": 54.0
+  },
+  "paths": 8,
+  "informed": false,
+  "nested": false,
+  "n": 1024,
+  "runtime_seconds": 37.0680892850005,
+  "max_ledger_error": 0.0,
+  "objective": 3.8940430735306775,
+  "qualified_service": 3.8940430735306775,
+  "uniform_service": 3.36474609375,
+  "salvage": 0.0,
+  "paid": 10.611718750000003,
+  "free_budget": 10.988281250000002,
+  "blocked": 0.0,
+  "effort": 24.113556103736492,
+  "released": 0.0
+}

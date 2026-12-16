@@ -1,0 +1,76 @@
+\subsection{Engineering headroom and instrument reversals}
+\label{sec:stock-headroom}
+
+The baseline initial condition permits one successful engineering increment
+per cohort. A sensitivity model increases the ceiling to $\bar x=3$ while
+retaining $x_{i0}=v_{i0}=1$, allowing two successful increments. A separate
+check keeps $\bar x=2$ and starts both stocks at zero. The contribution
+function $\theta_i=0.45/(1+0.5x_i)$, six-period horizon, one intervention
+per period, budget 2.4 and grant terms remain fixed. Service and terminal
+engineering stock are divided by $\bar x$; this common positive scaling
+cannot change policy rankings within a configuration. Absolute objective
+levels across configurations have different initial normalised service.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Stock configuration & Physical states & Reversals & Unresolved signs\\
+\midrule
+$\bar x=2,\ x_0=1$ & 375 & 13/45 & 0\\
+$\bar x=3,\ x_0=1$ & 2187 & 16/45 & 0\\
+$\bar x=2,\ x_0=0$ & 648 & 10/45 & 0\\
+\bottomrule
+\end{tabular}
+\caption{Settlement-induced instrument reversals across the same 45 delivery,
+invalidation and terminal-value combinations. A reversal requires locked
+matching to be inferior to direct grants and the prompt matching lower
+bound to exceed direct grants. Signs use continuous-finance brackets at
+cash mesh 0.01, with finer meshes for initially unresolved contrasts.}
+\label{tab:stock-headroom}
+\end{table}
+
+The enlarged-ceiling design contains 2,187 physical and exposure
+states and retains 16 confirmed reversals. The zero-stock
+check retains 10. The corresponding unresolved-sign
+counts are 0 and 0.
+These are counts within the experimental grid, rather than probabilities.
+The reversals therefore persist when each cohort can receive two successful
+deliveries, although their parameter region changes.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Stock configuration & Locked difference & Prompt difference bracket\\
+\midrule
+$\bar x=2,\ x_0=1$ & -0.021744 & [0.015315, 0.015868]\\
+$\bar x=3,\ x_0=1$ & -0.022427 & [0.003416, 0.003784]\\
+$\bar x=2,\ x_0=0$ & -0.012642 & [0.019856, 0.022686]\\
+\bottomrule
+\end{tabular}
+\caption{Matching-minus-direct value at the fixed comparison point
+$\lambda=0.8$, $p_Z=0.22$ and $\eta=0$. Each difference compares instruments
+within a common stock configuration and objective.}
+\label{tab:stock-example}
+\end{table}
+
+Exact occupancy propagation also measures saturation directly. Under nominal
+mechanics, prompt matching and $\eta=0$, using the policy optimised on the
+0.04 cash mesh, the expected fraction of cohorts at
+the ceiling after period three is 0.5517 in the baseline,
+0.1055 with the larger ceiling, and 0.1565
+with zero initial stock. Their period-six fractions are
+0.7501, 0.2949 and 0.4064.
+Saturation limits further capital opportunities but does not itself revoke
+qualification. Late service also depends on invalidation, review allocation
+and available resources. Moreover, a single successful increment can require
+several unsuccessful funded attempts, so comparing the maximum number of
+deliveries with total intervention slots does not establish saturation.
+
+The generalised implementation reproduces all baseline transition and payoff
+arrays and 18 complete policies exactly. Independent forward propagation
+checks every coarse optimisation and each refined lower value. Across this
+extension, the largest Bellman--forward discrepancy is
+$3.55\times10^{-15}$, and the largest financial
+account discrepancy is $8.88\times10^{-16}$ resource units.

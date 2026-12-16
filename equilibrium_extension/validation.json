@@ -1,0 +1,12 @@
+{
+  "active_face_oracle_cases": 181,
+  "cases_with_active_positive_upper_bound": 89,
+  "max_coordinate_difference_from_independent_face_enumeration": 3.1086244689504383e-15,
+  "max_projected_gradient_residual": 1.3322676295501878e-14,
+  "exhaustive_three_cohort_state_portfolio_pairs": 128,
+  "sampled_twenty_seven_cohort_state_portfolio_pairs": 1024,
+  "max_difference_from_frozen_fast_solver": 2.220446049250313e-16,
+  "exhaustive_scope": "All x in {1,2}^3 and eligible direct/matched/no-award portfolios, for nominal and adverse contribution coefficients; review is contribution-equivalent to no award.",
+  "general_solver_scope": "Arbitrary finite h, nonnegative finite heterogeneous effort caps, delta>0 and q>=0; upper and lower bounds may bind.",
+  "status": "passed"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "joint_adverse__D_locked_c0__eta0__nominal__index",
+  "stage": "specification_controls",
+  "scenario": "joint_adverse",
+  "programme": "D_locked_c0",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "index",
+  "n": 512,
+  "runtime_seconds": 0.0829253419979068,
+  "objective": 4.525979916621355,
+  "qualified_service": 4.525979916621355,
+  "uniform_service": 4.077799479166667,
+  "salvage": 0.0,
+  "paid": 21.600000000000005,
+  "free_budget": 0.0,
+  "blocked": 4.163336342344337e-16,
+  "effort": 20.463983780613717,
+  "released": 0.0
+}

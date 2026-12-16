@@ -1,0 +1,20 @@
+{
+  "id": "lower_delivery__M_locked_c11__eta0__nominal__rollout",
+  "stage": "validation",
+  "scenario": "lower_delivery",
+  "programme": "M_locked_c11",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "rollout",
+  "n": 4096,
+  "runtime_seconds": 62.96471742601352,
+  "objective": 5.454867591058252,
+  "qualified_service": 5.454867591058252,
+  "uniform_service": 5.221896701388889,
+  "salvage": 0.0,
+  "paid": 17.792468145658532,
+  "free_budget": 1.346875,
+  "blocked": 2.460656854341465,
+  "effort": 27.433318670930745,
+  "released": 0.0
+}

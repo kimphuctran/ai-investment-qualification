@@ -1,0 +1,20 @@
+{
+  "id": "lower_delivery__D_locked_c0__eta0__nominal__rollout",
+  "stage": "selection",
+  "scenario": "lower_delivery",
+  "programme": "D_locked_c0",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "rollout",
+  "n": 256,
+  "runtime_seconds": 3.6994853419964784,
+  "objective": 5.849523377562557,
+  "qualified_service": 5.849523377562557,
+  "uniform_service": 5.615451388888889,
+  "salvage": 0.0,
+  "paid": 19.6,
+  "free_budget": 2.0000000000000004,
+  "blocked": 3.8996583739958625e-16,
+  "effort": 23.471493011423217,
+  "released": 0.0
+}

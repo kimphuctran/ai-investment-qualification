@@ -1,0 +1,29 @@
+{
+  "id": "joint_adverse__D_K9_extra_c3__p8__nominal",
+  "stage": "capacity",
+  "scenario": "joint_adverse",
+  "programme": {
+    "id": "D_K9_extra_c3",
+    "capital": "direct",
+    "settlement": "locked",
+    "capacity_cost": 3,
+    "extra_review_slots": 3,
+    "shared_slots": 9,
+    "gross_budget": 54.0
+  },
+  "paths": 8,
+  "informed": false,
+  "nested": false,
+  "n": 1024,
+  "runtime_seconds": 56.52394051000192,
+  "max_ledger_error": 5.684341886080802e-15,
+  "objective": 4.860666255396864,
+  "qualified_service": 4.860666255396864,
+  "uniform_service": 4.452926070601851,
+  "salvage": 0.0,
+  "paid": 20.697265625000004,
+  "free_budget": 0.9027343750000001,
+  "blocked": 5.932754287840681e-17,
+  "effort": 23.52557207569089,
+  "released": 0.0
+}

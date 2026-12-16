@@ -1,0 +1,79 @@
+EU27 data extension: scope, provenance and exclusions
+Analysis cutoff and retrieval date: 18 November 2026.
+
+1. Primary observations
+The retained official Eurostat JSON-stat extracts underpin every adoption value.
+Dataset isoc_eb_ai; E_AI_TANY = enterprises using at least one AI technology;
+PC_ENT = percentage of enterprises. NACE Rev. 2 scope C10-S951_X_K comprises
+sections C-J and L-N plus group 95.1. Sizes are 10-49, 50-249, 250+, and all 10+,
+defined by employees and self-employed persons. The cross-sector size panel is
+not manufacturing-by-size data. The activity/manufacturing data copied into this
+directory remain separate contextual extracts and do not calibrate the model.
+
+The 448-cell retained panel includes 27 countries and the EU27_2020 aggregate,
+four size classes and 2021, 2023, 2024, 2025. The national analysis uses exactly
+432 cells. The EU's 16 cells are exported separately as benchmarks and are not a
+28th country. EL is Eurostat's code for Greece; no GR row has been omitted.
+There is no interpolation of the missing 2022 module. Extracts were retrieved on
+18 November 2026; their dataset updated timestamp is 15 June 2026. Original raw
+bytes, query URLs, source timestamps, flags, hashes and manifests are retained.
+
+The official b (break) flag occurs in FR and SE in 2023 for all four sizes, and
+NL in 2025 for small and all 10+. None of the selected 2024 national cells carries
+a published status flag. Blank status means no published flag in this extract,
+not certification of absence of sampling or measurement error. No cell-level
+sampling variance or survey denominator was supplied in these aggregate extracts.
+
+2. New 2025 category and bounded interpretation
+E_AI_TPVSG is AI generating pictures, videos and sound/audio. Eurostat explicitly
+states that this separate questionnaire category is new in 2025. All 112 country-
+size cells, including the EU benchmark, are retained. Earlier absence is not zero.
+For reported any-AI rate a and new-category rate g, the union of the remaining
+2025 categories lies in [max(0,a-g),a] because overlap is unobserved. The exported
+bounds are logical marginal bounds, not confidence intervals, and do not remove
+other wording, population or survey changes. Comparing them with 2024 is a
+taxonomy/exposure sensitivity exercise, not a clean temporal validation.
+
+3. Enterprise counts: why population weights are not supplied
+Dataset sbs_sc_ovw, indicator ENT_NR, year 2024 was retrieved on 18 November 2026;
+dataset updated 30 September 2026. Summing disjoint NACE C,D,E,F,G,H,I,J,L,M,N,S951
+and sizes 10-19 plus 20-49 gives 24 required components per country. SBS labels
+these size classes as persons employed. This matches the activity coverage and
+nominal size bands of the adoption panel, but not its exact survey denominator.
+SBS is annual whereas ICT survey frames are business-register snapshots, often
+from the preceding year's final months and updated for births/deaths/activity.
+
+Of 648 required components, 16 are confidential and missing. National totals are
+complete for 19 countries; totals remain blank for BE,BG,CY,EL,ES,HU,IE,SK. A
+separate retained API query confirms no directly published 10-49 aggregate for
+the selected series. No confidential value was reconstructed and no unknown
+component was set to zero. The 19 complete counts are appendix descriptions only;
+no weights are fitted on 19 countries or extrapolated to 27. Even a fully observed
+SBS total would require denominator/frame reconciliation before interpreting
+adoption multiplied by count as observed AI-using enterprises.
+
+The primary model therefore uses 27 equal-sized hypothetical country cohorts,
+weighted by their observed 2024 small-enterprise rates after normalization. These
+are exposure shares under a design assumption, not national enterprise shares,
+optimal euro allocations, technological capacities, or measured sovereignty.
+
+4. Reproduction
+From the eu27 directory, using Python with numpy,pandas,scipy,matplotlib:
+    python data/prepare_eurostat.py
+    python analysis/analyse_eu27.py
+Both work from retained local raw data. The first command's optional legacy
+reconciliation uses the old four-jurisdiction table only when that file exists;
+it does not change the national observations. The original evidence_notes.txt
+is preserved from the earlier three-country case; this file governs the EU27
+extension's analysis scope. To fetch a new official vintage explicitly:
+    python data/prepare_eurostat.py --refresh
+    python data/fetch_sbs_sources.py --refresh-data --archive-metadata
+A refresh can change published data and must be reported as a new extraction.
+
+5. Official metadata and provenance
+https://ec.europa.eu/eurostat/cache/metadata/en/isoc_e_esms.htm
+https://ec.europa.eu/eurostat/cache/metadata/en/sbs_esms.htm
+https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251211-2
+Dataset identifiers: https://doi.org/10.2908/ISOC_EB_AI and
+https://doi.org/10.2908/SBS_SC_OVW . Exact API queries are in the raw manifests.
+Metadata HTML snapshots and retrieval manifests accompany the source data.

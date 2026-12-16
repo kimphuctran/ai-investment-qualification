@@ -1,0 +1,29 @@
+{
+  "id": "nominal__D_K9_extra_c1__p8__nominal",
+  "stage": "capacity",
+  "scenario": "nominal",
+  "programme": {
+    "id": "D_K9_extra_c1",
+    "capital": "direct",
+    "settlement": "locked",
+    "capacity_cost": 1,
+    "extra_review_slots": 3,
+    "shared_slots": 9,
+    "gross_budget": 54.0
+  },
+  "paths": 8,
+  "informed": false,
+  "nested": false,
+  "n": 1024,
+  "runtime_seconds": 66.12273189299685,
+  "max_ledger_error": 5.684341886080802e-15,
+  "objective": 6.370388182702031,
+  "qualified_service": 6.370388182702031,
+  "uniform_service": 6.158745659722222,
+  "salvage": 0.0,
+  "paid": 19.235546875,
+  "free_budget": 2.364453125,
+  "blocked": 1.5508427875232656e-16,
+  "effort": 18.97815316029059,
+  "released": 0.0
+}

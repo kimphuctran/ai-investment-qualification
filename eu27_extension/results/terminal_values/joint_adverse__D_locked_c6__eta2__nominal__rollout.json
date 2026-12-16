@@ -1,0 +1,20 @@
+{
+  "id": "joint_adverse__D_locked_c6__eta2__nominal__rollout",
+  "stage": "terminal_values",
+  "scenario": "joint_adverse",
+  "programme": "D_locked_c6",
+  "eta": 2.0,
+  "informed": false,
+  "mode": "rollout",
+  "n": 512,
+  "runtime_seconds": 14.417608867002855,
+  "objective": 6.25300952620592,
+  "qualified_service": 4.747780073242022,
+  "uniform_service": 4.328486689814815,
+  "salvage": 1.5052294529638979,
+  "paid": 21.548437500000006,
+  "free_budget": 0.051562500000000004,
+  "blocked": 1.1657341758564144e-16,
+  "effort": 23.21880472708336,
+  "released": 0.0
+}

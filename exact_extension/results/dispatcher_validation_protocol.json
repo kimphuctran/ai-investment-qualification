@@ -1,0 +1,20 @@
+{
+  "source_sha256": {
+    "contract_model.py": "f72238f42000fd8b8631323a44fff7f30586b4fc169ba8f6510d504b29ebf932",
+    "fund_core.py": "44eede3ed13f78e951798b240efb7ade9771d9e74dd9e9641c8f7b64f420162c"
+  },
+  "episodes_per_cell": 4096,
+  "cells": 14,
+  "world_seed": 202612160371,
+  "planning_seed": 202612160472,
+  "planning_paths": 8,
+  "settlement": "locked",
+  "horizon": 6,
+  "initial_budget_ticks": 6,
+  "oracle": "Independent finite-state backward induction, exact original integer-tick budget",
+  "gap_estimator": "Mean trajectory sum of exact Bellman residuals; reported uncertainty is its Monte Carlo standard error",
+  "no_oracle_leakage": "Dispatcher chooses first; oracle action values are evaluated afterwards solely for the diagnostic",
+  "terminal_expectation_checked_for_each_family_and_model": true,
+  "terminal_exactness_claim": "eta=0 only; eta=2 menu is explicitly assessed against complete terminal enumeration",
+  "all_checks_passed": true
+}

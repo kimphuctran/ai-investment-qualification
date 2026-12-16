@@ -1,0 +1,20 @@
+{
+  "id": "nominal__M_immediate_c0__eta0__nominal__rollout",
+  "stage": "specification_controls",
+  "scenario": "nominal",
+  "programme": "M_immediate_c0",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "rollout",
+  "n": 512,
+  "runtime_seconds": 7.970943624994106,
+  "objective": 6.543263017109446,
+  "qualified_service": 6.543263017109446,
+  "uniform_service": 6.219798900462964,
+  "salvage": 0.0,
+  "paid": 20.167563305518716,
+  "free_budget": 1.432436694481285,
+  "blocked": 0.0,
+  "effort": 21.084809080409766,
+  "released": 4.637124194481286
+}

@@ -1,0 +1,14 @@
+{
+  "conditions": 405,
+  "independent_transition_sums": true,
+  "faster_settlement_value_monotonicity": true,
+  "direct_only_settlement_invariance": true,
+  "unrestricted_family_dominance": true,
+  "terminal_coefficient_value_monotonicity": true,
+  "largest_bellman_occupancy_discrepancy": 3.552713678800501e-15,
+  "largest_probability_mass_error": 4.440892098500626e-16,
+  "largest_accounting_error": 8.881784197001252e-16,
+  "locked_to_prompt_matching_ranking_reversals": 13,
+  "number_of_parameter_combinations": 45,
+  "elapsed_seconds": 18.170218243998534
+}

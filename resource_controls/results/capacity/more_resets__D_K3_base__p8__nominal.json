@@ -1,0 +1,29 @@
+{
+  "id": "more_resets__D_K3_base__p8__nominal",
+  "stage": "capacity",
+  "scenario": "more_resets",
+  "programme": {
+    "id": "D_K3_base",
+    "capital": "direct",
+    "settlement": "locked",
+    "capacity_cost": 0,
+    "extra_review_slots": 0,
+    "shared_slots": 3,
+    "gross_budget": 54.0
+  },
+  "paths": 8,
+  "informed": false,
+  "nested": false,
+  "n": 1024,
+  "runtime_seconds": 17.069309757001065,
+  "max_ledger_error": 0.0,
+  "objective": 4.502691183158369,
+  "qualified_service": 4.502691183158369,
+  "uniform_service": 3.7993344907407405,
+  "salvage": 0.0,
+  "paid": 10.698046875000003,
+  "free_budget": 10.901953125000002,
+  "blocked": 0.0,
+  "effort": 21.337810474584508,
+  "released": 0.0
+}

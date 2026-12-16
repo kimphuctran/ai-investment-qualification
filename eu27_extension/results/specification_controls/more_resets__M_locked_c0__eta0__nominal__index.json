@@ -1,0 +1,20 @@
+{
+  "id": "more_resets__M_locked_c0__eta0__nominal__index",
+  "stage": "specification_controls",
+  "scenario": "more_resets",
+  "programme": "M_locked_c0",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "index",
+  "n": 512,
+  "runtime_seconds": 0.07788967900341959,
+  "objective": 4.602653841074511,
+  "qualified_service": 4.602653841074511,
+  "uniform_service": 4.132486979166667,
+  "salvage": 0.0,
+  "paid": 16.99275556437506,
+  "free_budget": 0.0,
+  "blocked": 4.607244435624944,
+  "effort": 20.214410162632454,
+  "released": 0.0
+}

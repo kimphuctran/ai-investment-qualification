@@ -1,0 +1,85 @@
+{
+  "source_hashes_match": true,
+  "tables": [
+    {
+      "file": "cash_mesh_brackets.csv",
+      "rows": 108,
+      "maximum_numeric_difference": 0.0,
+      "non_runtime_changes": []
+    },
+    {
+      "file": "dispatcher_exact_validation.csv",
+      "rows": 14,
+      "maximum_numeric_difference": 0.0,
+      "non_runtime_changes": []
+    },
+    {
+      "file": "dispatcher_publication_table.csv",
+      "rows": 14,
+      "maximum_numeric_difference": 0.0,
+      "non_runtime_changes": []
+    },
+    {
+      "file": "dispatcher_terminal_checks.csv",
+      "rows": 12,
+      "maximum_numeric_difference": 0.0,
+      "non_runtime_changes": []
+    },
+    {
+      "file": "finite_policy_minimax_regret.csv",
+      "rows": 27,
+      "maximum_numeric_difference": 0.0,
+      "non_runtime_changes": []
+    },
+    {
+      "file": "mechanism_grid.csv",
+      "rows": 405,
+      "maximum_numeric_difference": 0.0,
+      "non_runtime_changes": []
+    },
+    {
+      "file": "model_misspecification.csv",
+      "rows": 243,
+      "maximum_numeric_difference": 0.0,
+      "non_runtime_changes": []
+    },
+    {
+      "file": "nominal_period_accounts.csv",
+      "rows": 54,
+      "maximum_numeric_difference": 0.0,
+      "non_runtime_changes": []
+    },
+    {
+      "file": "nominal_settlement_terminal.csv",
+      "rows": 27,
+      "maximum_numeric_difference": 0.0,
+      "non_runtime_changes": []
+    },
+    {
+      "file": "programme_region_brackets.csv",
+      "rows": 45,
+      "maximum_numeric_difference": 0.0,
+      "non_runtime_changes": []
+    },
+    {
+      "file": "programme_value_differences.csv",
+      "rows": 135,
+      "maximum_numeric_difference": 0.0,
+      "non_runtime_changes": []
+    }
+  ],
+  "maximum_numeric_difference_over_retained_rows": 0.0,
+  "comparison_tolerance": 1e-10,
+  "excluded_columns": "elapsed/solve/evaluation seconds only",
+  "exact_optimisation_and_forward_evaluation_panels_reexecuted_from_current_sources": true,
+  "reexecuted_table_names": [
+    "mechanism_grid.csv",
+    "model_misspecification.csv",
+    "finite_policy_minimax_regret.csv",
+    "nominal_settlement_terminal.csv",
+    "nominal_period_accounts.csv",
+    "cash_mesh_brackets.csv",
+    "programme_value_differences.csv"
+  ],
+  "other_tables": "Compared unchanged retained CSVs; source hashes for the separately run dispatcher validation were checked against packaged identical snapshots. Region brackets were separately regenerated with report_exact_extension.py."
+}

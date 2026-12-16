@@ -1,0 +1,20 @@
+{
+  "id": "nominal__D_locked_c0__eta0.5__nominal__rollout",
+  "stage": "terminal_values",
+  "scenario": "nominal",
+  "programme": "D_locked_c0",
+  "eta": 0.5,
+  "informed": false,
+  "mode": "rollout",
+  "n": 512,
+  "runtime_seconds": 11.48093616800179,
+  "objective": 6.874198943969825,
+  "qualified_service": 6.406371435005802,
+  "uniform_service": 6.157190393518519,
+  "salvage": 0.4678275089640209,
+  "paid": 20.667187500000004,
+  "free_budget": 0.9328125,
+  "blocked": 4.829470157119432e-16,
+  "effort": 18.046582614791852,
+  "released": 0.0
+}

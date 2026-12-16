@@ -1,0 +1,19 @@
+{
+  "file": "isoc_eb_ai_machine_learning_pc_ent.json",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?lang=en&indic_is=E_AI_TML&unit=PC_ENT",
+  "retrieved_at_utc": "2026-11-18T19:46:24.183351+00:00",
+  "dataset_updated": "2026-06-15T11:00:00+0200",
+  "bytes": 12934,
+  "sha256": "b0233a71ceb85167a36941ef8661a1e01cf33879bac21d31754100fcf56f88d0",
+  "headers": {
+    "date": "Wed, 18 Nov 2026 19:46:24 GMT",
+    "content-type": "application/json",
+    "access-control-allow-headers": "Content-Type, Accept, X-Requested-With",
+    "access-control-allow-methods": "GET",
+    "access-control-allow-origin": "*",
+    "x-envoy-upstream-service-time": "48",
+    "server": "envoy",
+    "connection": "close",
+    "transfer-encoding": "chunked"
+  }
+}

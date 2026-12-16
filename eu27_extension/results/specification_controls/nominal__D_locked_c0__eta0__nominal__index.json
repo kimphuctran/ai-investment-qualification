@@ -1,0 +1,20 @@
+{
+  "id": "nominal__D_locked_c0__eta0__nominal__index",
+  "stage": "specification_controls",
+  "scenario": "nominal",
+  "programme": "D_locked_c0",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "index",
+  "n": 512,
+  "runtime_seconds": 0.08329946999947424,
+  "objective": 6.277357891190775,
+  "qualified_service": 6.277357891190775,
+  "uniform_service": 5.944155092592593,
+  "salvage": 0.0,
+  "paid": 21.596875000000004,
+  "free_budget": 0.003125,
+  "blocked": 4.1841530240560585e-16,
+  "effort": 15.542422550563366,
+  "released": 0.0
+}

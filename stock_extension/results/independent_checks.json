@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "configurations": [
+    {
+      "stock_cap": 2,
+      "initial_stock": 1,
+      "physical_states": 375,
+      "encoded_states_verified": 375,
+      "maximum_terminal_expectation_error": 6.661338147750939e-16,
+      "one_period_settlement_invariance": true,
+      "maximum_game_best_response_residual": 5.551115123125783e-17
+    },
+    {
+      "stock_cap": 3,
+      "initial_stock": 1,
+      "physical_states": 2187,
+      "encoded_states_verified": 2187,
+      "maximum_terminal_expectation_error": 5.551115123125783e-16,
+      "one_period_settlement_invariance": true,
+      "maximum_game_best_response_residual": 5.551115123125783e-17
+    },
+    {
+      "stock_cap": 2,
+      "initial_stock": 0,
+      "physical_states": 648,
+      "encoded_states_verified": 648,
+      "maximum_terminal_expectation_error": 6.661338147750939e-16,
+      "one_period_settlement_invariance": true,
+      "maximum_game_best_response_residual": 1.1102230246251565e-16
+    }
+  ]
+}

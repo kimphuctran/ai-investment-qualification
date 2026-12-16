@@ -1,0 +1,4 @@
+configuration,stock_cap,initial_stock,states,combinations,confirmed_reversals,unresolved_signs,largest_bracket_width
+cap2_start1,2,1,375,45,13,0,0.0144540289208583
+cap3_start1,3,1,2187,45,16,0,0.0107907612305453
+cap2_start0,2,0,648,45,10,0,0.0280999324342535

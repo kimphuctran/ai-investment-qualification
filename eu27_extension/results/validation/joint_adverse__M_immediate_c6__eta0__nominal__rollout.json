@@ -1,0 +1,20 @@
+{
+  "id": "joint_adverse__M_immediate_c6__eta0__nominal__rollout",
+  "stage": "validation",
+  "scenario": "joint_adverse",
+  "programme": "M_immediate_c6",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "rollout",
+  "n": 4096,
+  "runtime_seconds": 70.7073184419969,
+  "objective": 4.789266830045754,
+  "qualified_service": 4.789266830045754,
+  "uniform_service": 4.341191044560185,
+  "salvage": 0.0,
+  "paid": 21.025496549708066,
+  "free_budget": 0.5745034502919384,
+  "blocked": 0.0,
+  "effort": 24.97296769654517,
+  "released": 3.7053628252919384
+}

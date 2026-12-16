@@ -1,0 +1,7 @@
+{
+  "description": "Exact retained Eurostat raw/metadata/CSV files copied from preceding EU27 edition; no refreshed observations.",
+  "retrieved": "2026-11-18",
+  "script_change": "Only optional reconciliation file path made local to this standalone edition; extraction algorithm unchanged.",
+  "original_script_sha256": "d08e400b1613926c5db58a4fde4294f0b09acdb51996e52cdaa985eabb506ee2",
+  "current_script_sha256": "2c647d36be0b0a4771ee012e748c4ade03d3d52ed788c90cb21ce87805ce2c98"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "joint_adverse__D_locked_c11__eta0__nominal__rollout",
+  "stage": "validation",
+  "scenario": "joint_adverse",
+  "programme": "D_locked_c11",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "rollout",
+  "n": 4096,
+  "runtime_seconds": 71.84341739597585,
+  "objective": 4.705879115378158,
+  "qualified_service": 4.705879115378158,
+  "uniform_service": 4.308403862847223,
+  "salvage": 0.0,
+  "paid": 20.836230468750003,
+  "free_budget": 0.76376953125,
+  "blocked": 7.077671781985374e-17,
+  "effort": 24.199531210505285,
+  "released": 0.0
+}

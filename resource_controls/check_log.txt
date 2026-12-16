@@ -1,0 +1,8 @@
+{
+  "baseline_cells": 64,
+  "baseline_trajectories": 4096,
+  "baseline_max_output_error": 0.0,
+  "baseline_max_account_error": 5.684341886080802e-15,
+  "nested64_reference_max_output_error": 0.0,
+  "status": "passed"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "nominal__D_locked_c11__eta0__nominal__rollout",
+  "stage": "selection",
+  "scenario": "nominal",
+  "programme": "D_locked_c11",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "rollout",
+  "n": 256,
+  "runtime_seconds": 4.374703913998019,
+  "objective": 6.140547547263126,
+  "qualified_service": 6.140547547263126,
+  "uniform_service": 5.879340277777778,
+  "salvage": 0.0,
+  "paid": 20.125,
+  "free_budget": 1.475,
+  "blocked": 1.1657341758564142e-16,
+  "effort": 20.26156753069003,
+  "released": 0.0
+}

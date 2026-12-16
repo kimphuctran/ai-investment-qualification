@@ -1,0 +1,20 @@
+{
+  "id": "more_resets__M_immediate_c0__eta0__nominal__index",
+  "stage": "specification_controls",
+  "scenario": "more_resets",
+  "programme": "M_immediate_c0",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "index",
+  "n": 512,
+  "runtime_seconds": 0.07760899699860602,
+  "objective": 5.338873617411096,
+  "qualified_service": 5.338873617411096,
+  "uniform_service": 4.763780381944445,
+  "salvage": 0.0,
+  "paid": 21.38719911970698,
+  "free_budget": 0.21280088029301822,
+  "blocked": 0.0,
+  "effort": 20.03919598341759,
+  "released": 5.465925880293019
+}

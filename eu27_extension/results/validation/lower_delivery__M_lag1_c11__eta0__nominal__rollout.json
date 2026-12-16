@@ -1,0 +1,20 @@
+{
+  "id": "lower_delivery__M_lag1_c11__eta0__nominal__rollout",
+  "stage": "validation",
+  "scenario": "lower_delivery",
+  "programme": "M_lag1_c11",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "rollout",
+  "n": 4096,
+  "runtime_seconds": 63.06621346301472,
+  "objective": 5.665351587598732,
+  "qualified_service": 5.665351587598732,
+  "uniform_service": 5.37451171875,
+  "salvage": 0.0,
+  "paid": 20.53929219816777,
+  "free_budget": 1.0607078018322342,
+  "blocked": 5.637851296924623e-18,
+  "effort": 27.166947381761837,
+  "released": 4.038637489332235
+}

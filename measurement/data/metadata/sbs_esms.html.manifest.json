@@ -1,0 +1,12 @@
+{
+  "source_url": "https://ec.europa.eu/eurostat/cache/metadata/en/sbs_esms.htm",
+  "retrieved_at_utc": "2026-11-18T21:46:42.935279+00:00",
+  "sha256": "26c70557b455357b64c8e6d3289b3f8db55e18794e30bbcbd9c716af0cee274c",
+  "bytes": 229553,
+  "headers": {
+    "content-type": "text/html",
+    "date": "Wed, 18 Nov 2026 21:46:42 GMT",
+    "etag": "\"37ec5-66064293bcffc:dtagent10343260715123811bMYz:dtagent10343260715123811bMYz\"",
+    "last-modified": "Mon, 16 Nov 2026 12:46:03 GMT"
+  }
+}

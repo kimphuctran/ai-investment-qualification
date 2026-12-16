@@ -1,0 +1,20 @@
+{
+  "id": "lower_delivery__M_immediate_c16__eta0__nominal__rollout",
+  "stage": "validation",
+  "scenario": "lower_delivery",
+  "programme": "M_immediate_c16",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "rollout",
+  "n": 4096,
+  "runtime_seconds": 67.36723171199992,
+  "objective": 5.549581724653407,
+  "qualified_service": 5.549581724653407,
+  "uniform_service": 5.2892071759259265,
+  "salvage": 0.0,
+  "paid": 20.76760846348023,
+  "free_budget": 0.832391536519771,
+  "blocked": 0.0,
+  "effort": 27.3818953079062,
+  "released": 3.124774349019771
+}

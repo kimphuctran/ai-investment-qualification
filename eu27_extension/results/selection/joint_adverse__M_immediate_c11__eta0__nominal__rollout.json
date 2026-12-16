@@ -1,0 +1,20 @@
+{
+  "id": "joint_adverse__M_immediate_c11__eta0__nominal__rollout",
+  "stage": "selection",
+  "scenario": "joint_adverse",
+  "programme": "M_immediate_c11",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "rollout",
+  "n": 256,
+  "runtime_seconds": 4.109011649998138,
+  "objective": 4.630325792909735,
+  "qualified_service": 4.630325792909735,
+  "uniform_service": 4.190465856481482,
+  "salvage": 0.0,
+  "paid": 21.12132492368307,
+  "free_budget": 0.47867507631693024,
+  "blocked": 0.0,
+  "effort": 25.12196109809662,
+  "released": 2.7974250763169306
+}

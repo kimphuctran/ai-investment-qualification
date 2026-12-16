@@ -1,0 +1,162 @@
+\subsection{Review scarcity and the price of extra capacity}
+\label{supp:revision-capacity}
+
+The resource-sensitivity panel fixes the gross budget at 21.6 and the horizon at nine
+periods. It compares three or nine shared intervention slots, direct or
+promptly settled matching grants, and no expansion against three additional
+review-only slots at prices 0, 0.4, 0.8, 1.2 and 2.4. The capital limit
+remains at the original shared-slot level when review capacity expands.
+Nominal, increased-invalidation and joint-adverse environments use 1,024
+paired worlds per cell. All controllers retain the nominal planning law
+and eight planning paths. This separate evaluation sample does not alter the
+original programme selection or its independent validation certificate.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}lrlll@{}}
+\toprule
+Environment & $K$ & Capital & $c_P=0$ & $c_P=2.4$\\
+\midrule
+Nominal & 3 & Direct & 0.6632 (0.0141) & 0.6424 (0.0138)\\
+Nominal & 3 & Matching & 0.7746 (0.0129) & 0.7054 (0.0128)\\
+Nominal & 9 & Direct & 0.0038 (0.0059) & -0.1296 (0.0081)\\
+Nominal & 9 & Matching & -0.0181 (0.0093) & -0.1620 (0.0101)\\
+More invalidation & 3 & Direct & 1.0278 (0.0124) & 0.9832 (0.0119)\\
+More invalidation & 3 & Matching & 1.0982 (0.0112) & 0.9948 (0.0109)\\
+More invalidation & 9 & Direct & 0.0034 (0.0083) & -0.2579 (0.0134)\\
+More invalidation & 9 & Matching & -0.0666 (0.0123) & -0.3205 (0.0165)\\
+Joint adverse & 3 & Direct & 0.8139 (0.0114) & 0.7926 (0.0112)\\
+Joint adverse & 3 & Matching & 0.8621 (0.0110) & 0.7997 (0.0106)\\
+Joint adverse & 9 & Direct & 0.0401 (0.0070) & -0.1411 (0.0096)\\
+Joint adverse & 9 & Matching & 0.0127 (0.0085) & -0.1771 (0.0106)\\
+\bottomrule
+\end{tabular}
+\caption{Mean service difference between the expanded and unexpanded programme, with paired Monte Carlo standard errors in parentheses. Each value compares the same capital instrument, shared capacity, environment and gross budget. These are differences between fixed rollout programmes, not differences between unrestricted dynamic optima. The complete price grid is retained in Online Resource~2.}
+\label{tab:supp-capacity-revision}
+\end{table}
+Per-period resource diagnostics distinguish a filled slot limit from a
+currently binding review-capacity constraint. The latter requires an
+eligible unserved review, all slots occupied, and sufficient reserve after
+the announced portfolio's maximum reservation to pay for another review.
+Budget blocking requires an eligible unserved review and insufficient
+remaining reserve for that review; it can coexist with a filled slot limit.
+The full per-world observations and per-period summaries are retained in
+Online Resource~2. Mean paired differences, their Monte Carlo standard
+errors and approximate pointwise 95\% intervals appear in
+\texttt{capacity\_differences.csv}. That file additionally provides
+simultaneous empirical Bernstein bounds across all 60 expansion contrasts,
+using the same bounded-return argument as the main study.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}lrlrrr@{}}
+\toprule
+Environment & $K$ & Capital & Capacity blocked & Budget blocked & Slots filled\\
+\midrule
+Nominal & 3 & Direct & 0.6790 & 0.0000 & 0.9513\\
+Nominal & 3 & Matching & 0.7412 & 0.0000 & 0.9629\\
+Nominal & 9 & Direct & 0.1559 & 0.0380 & 0.4406\\
+Nominal & 9 & Matching & 0.1781 & 0.0654 & 0.4181\\
+More invalidation & 3 & Direct & 0.7974 & 0.0000 & 0.9854\\
+More invalidation & 3 & Matching & 0.8256 & 0.0000 & 0.9900\\
+More invalidation & 9 & Direct & 0.3255 & 0.1098 & 0.5170\\
+More invalidation & 9 & Matching & 0.3160 & 0.1611 & 0.4928\\
+Joint adverse & 3 & Direct & 0.6093 & 0.0000 & 0.9738\\
+Joint adverse & 3 & Matching & 0.6368 & 0.0000 & 0.9870\\
+Joint adverse & 9 & Direct & 0.3218 & 0.0954 & 0.5632\\
+Joint adverse & 9 & Matching & 0.3020 & 0.1400 & 0.5151\\
+\bottomrule
+\end{tabular}
+\caption{Resource conditions for unexpanded programmes, expressed as fractions of all nine periods in 1,024 worlds. Blocking indicators are assessed after maximum reservations for the chosen portfolio and before refunds from that portfolio. They are operational diagnostics, not shadow prices. Online Resource~2 reports world-clustered Monte Carlo standard errors.}
+\label{tab:supp-binding-revision}
+\end{table}
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Capital & Free reserve & Review backlog & Saturation & Unassigned & Service\\
+\midrule
+Direct & 2.1332 & 12.0322 & 0.4509 & 9.0713 & 0.5052\\
+Matching & 1.2500 & 13.1553 & 0.4772 & 11.5996 & 0.4465\\
+\bottomrule
+\end{tabular}
+\caption{Terminal-period diagnostics for unexpanded programmes with nine shared slots in the joint-adverse environment. Free reserve, eligible review backlog and engineering saturation refer to the state before period-nine portfolio choice. Unassigned counts eligible cohorts receiving no intervention in that portfolio. Service is uniformly weighted period-nine service after review and before invalidation. All entries are means over 1,024 worlds; free reserve is in resource units, backlog and unassigned values are cohort counts, and saturation and service are fractions.}
+\label{tab:supp-terminal-revision}
+\end{table}
+\subsection{Planning-path sensitivity}
+\label{supp:revision-rollout}
+
+The path-count experiment compares 8, 32 and 64 planning paths for direct
+and promptly settled matching programmes with nine shared slots and no
+capacity purchase. Each policy is evaluated under nominal or informed
+planning in the increased-invalidation and joint-adverse environments.
+The 24 cells each contain 1,024 new paired evaluation worlds. At each
+decision, a 64-path planning bank is generated and its first $L$ paths
+are used. All path counts consume the same random-bank dimensions,
+so the smaller banks are nested prefixes throughout adaptive execution.
+Planning draws are common across root candidates. Separately generated
+evaluation disturbances are common across controllers; planning and
+evaluation use independent random banks.
+The same five portfolio-construction rules and continuation rule are used.
+Generated portfolios and continuation decisions can vary with the planning
+law and visited state.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Environment & Capital & Paths & Nominal & Informed & Difference & MCSE\\
+\midrule
+More invalidation & Direct & 8 & 5.7737 & 5.7314 & -0.0423 & 0.0074\\
+More invalidation & Direct & 32 & 5.8099 & 5.7624 & -0.0475 & 0.0065\\
+More invalidation & Direct & 64 & 5.8143 & 5.7616 & -0.0527 & 0.0063\\
+More invalidation & Matching & 8 & 5.7706 & 5.7540 & -0.0166 & 0.0118\\
+More invalidation & Matching & 32 & 5.8151 & 5.7802 & -0.0349 & 0.0104\\
+More invalidation & Matching & 64 & 5.8352 & 5.7806 & -0.0546 & 0.0102\\
+Joint adverse & Direct & 8 & 4.9244 & 4.8997 & -0.0247 & 0.0068\\
+Joint adverse & Direct & 32 & 4.9471 & 4.9050 & -0.0421 & 0.0050\\
+Joint adverse & Direct & 64 & 4.9407 & 4.9047 & -0.0360 & 0.0049\\
+Joint adverse & Matching & 8 & 4.9732 & 4.9331 & -0.0402 & 0.0097\\
+Joint adverse & Matching & 32 & 4.9889 & 4.9463 & -0.0426 & 0.0086\\
+Joint adverse & Matching & 64 & 5.0014 & 4.9472 & -0.0542 & 0.0080\\
+\bottomrule
+\end{tabular}
+\caption{Planning-specification comparison at each path count. Difference is informed minus nominal planning, with a paired Monte Carlo standard error. Approximate pointwise intervals and within-planner path-count differences are in Online Resource~2.}
+\label{tab:supp-path-revision}
+\end{table}
+The instrumented implementation reproduces all retained numerical outcome
+arrays exactly for the first 64 worlds in each of the 64 original
+programme--environment cells. At 64 paths, the nested implementation also
+matches the reference rollout's random layout and outcomes exactly in an
+eight-world joint-adverse matching check.
+Financial identities are checked with absolute tolerance $10^{-10}$ at
+each realised transition and at the horizon. Increasing the path count
+changes estimation noise and candidate choices; it leaves the restricted
+portfolio-construction rules and approximate continuation rule unchanged.
+
+\subsection{No-invalidation control and saturation}
+\label{supp:no-invalidation}
+
+Two additional controls set actual invalidation to zero for the unexpanded
+direct and promptly settled matching programmes with nine shared slots.
+Their planners remain nominal, and the actual and planning draws are
+paired with the nominal-capacity experiment. Without invalidation,
+qualification is pathwise nondecreasing: a review can only replace
+$v_{it}$ by $x_{it}\geq v_{it}$, and otherwise qualification persists.
+Engineering saturation can stop further growth but cannot by itself
+reduce uniformly weighted service. The exposure-weighted reward can
+still change when its regime changes.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Capital & Service & Saturation & Decreases & Nominal saturation\\
+\midrule
+Direct & 6.7648 & 0.8608 & 0 & 0.8398\\
+Matching & 6.9448 & 0.8913 & 0 & 0.8656\\
+\bottomrule
+\end{tabular}
+\caption{No-invalidation controls. Service is exposure-weighted cumulative service over nine periods. Saturation is the fraction of cohorts at the engineering ceiling after the final delivery. Decreases counts negative consecutive changes in uniformly weighted period service across all 1,024 paths. The zero count verifies the monotonicity property on these simulated paths.}
+\label{tab:supp-no-reset}
+\end{table}

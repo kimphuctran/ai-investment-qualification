@@ -1,0 +1,20 @@
+{
+  "id": "more_resets__D_locked_c0__eta0__informed__rollout",
+  "stage": "specification_controls",
+  "scenario": "more_resets",
+  "programme": "D_locked_c0",
+  "eta": 0.0,
+  "informed": true,
+  "mode": "rollout",
+  "n": 512,
+  "runtime_seconds": 7.354124692003097,
+  "objective": 5.754411028413953,
+  "qualified_service": 5.754411028413953,
+  "uniform_service": 5.256004050925926,
+  "salvage": 0.0,
+  "paid": 19.979687500000004,
+  "free_budget": 1.6203125,
+  "blocked": 4.0592529337857286e-16,
+  "effort": 20.40817472840172,
+  "released": 0.0
+}

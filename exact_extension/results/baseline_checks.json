@@ -1,0 +1,22 @@
+{
+  "retained_nominal_value": 4.04137535455831,
+  "one_period_zero_terminal_actions": [
+    0,
+    0,
+    0
+  ],
+  "one_period_positive_terminal_actions": [
+    6,
+    6,
+    6
+  ],
+  "one_period_settlement_invariance": true,
+  "two_period_locked_lag_equivalence": true,
+  "original_source_comparison": "passed",
+  "original_source_sha256": "ae2359fd4e78a7ebb055739d2228e6357987d975710468cd2a31e46954d0825c",
+  "compared_state_action_pairs": 3750,
+  "maximum_transition_probability_error": 5.551115123125783e-17,
+  "maximum_reward_error": 0.0,
+  "maximum_effort_error": 0.0,
+  "maximum_actual_payment_error": 0.0
+}

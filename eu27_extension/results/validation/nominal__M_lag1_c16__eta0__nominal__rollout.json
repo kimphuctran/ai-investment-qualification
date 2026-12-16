@@ -1,0 +1,20 @@
+{
+  "id": "nominal__M_lag1_c16__eta0__nominal__rollout",
+  "stage": "validation",
+  "scenario": "nominal",
+  "programme": "M_lag1_c16",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "rollout",
+  "n": 4096,
+  "runtime_seconds": 63.66115956199246,
+  "objective": 6.073519144351625,
+  "qualified_service": 6.073519144351625,
+  "uniform_service": 5.792588975694445,
+  "salvage": 0.0,
+  "paid": 20.90256885749004,
+  "free_budget": 0.6974311425099637,
+  "blocked": 2.6020852139652106e-18,
+  "effort": 21.399116966095605,
+  "released": 2.508270986259964
+}

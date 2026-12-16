@@ -1,0 +1,20 @@
+{
+  "id": "nominal__M_locked_c16__eta0__nominal__rollout",
+  "stage": "selection",
+  "scenario": "nominal",
+  "programme": "M_locked_c16",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "rollout",
+  "n": 256,
+  "runtime_seconds": 4.125024872000722,
+  "objective": 5.788954838677412,
+  "qualified_service": 5.788954838677412,
+  "uniform_service": 5.498191550925926,
+  "salvage": 0.0,
+  "paid": 19.546124042998624,
+  "free_budget": 0.46562500000000007,
+  "blocked": 1.58825095700138,
+  "effort": 21.691825523371808,
+  "released": 0.0
+}

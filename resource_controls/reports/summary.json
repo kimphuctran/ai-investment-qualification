@@ -1,0 +1,15 @@
+{
+  "cells": 98,
+  "paired_worlds_per_cell": 1024,
+  "evaluated_trajectories": 100352,
+  "distinct_actual_world_banks": 5,
+  "capacity_contrasts": 60,
+  "rollout_information_contrasts": 12,
+  "positive_capacity_point_estimates": 35,
+  "positive_capacity_approx95_lower": 31,
+  "positive_capacity_simultaneous_Bernstein_lower": 30,
+  "max_absolute_financial_residual": 7.105427357601002e-15,
+  "max_absolute_service_aggregation_error": 1.7763568394002505e-15,
+  "no_reset_max_uniform_service_decrease": 0.0,
+  "scope": "Targeted revision diagnostics under stated mechanisms, fixed rollout controller, and independent revision seeds; no update to original selected programme/certificate"
+}

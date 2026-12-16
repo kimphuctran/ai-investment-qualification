@@ -1,0 +1,394 @@
+{
+  "baseline_cells": 64,
+  "baseline_trajectories": 4096,
+  "baseline_max_output_error": 0.0,
+  "baseline_max_account_error": 5.684341886080802e-15,
+  "nested64_reference_max_output_error": 0.0,
+  "cells": [
+    {
+      "scenario": "nominal",
+      "programme": "D_locked_c0",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "nominal",
+      "programme": "D_locked_c6",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "nominal",
+      "programme": "D_locked_c11",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "nominal",
+      "programme": "D_locked_c16",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "nominal",
+      "programme": "M_locked_c0",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "nominal",
+      "programme": "M_locked_c6",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "nominal",
+      "programme": "M_locked_c11",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "nominal",
+      "programme": "M_locked_c16",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "nominal",
+      "programme": "M_lag1_c0",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "nominal",
+      "programme": "M_lag1_c6",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "nominal",
+      "programme": "M_lag1_c11",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "nominal",
+      "programme": "M_lag1_c16",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "nominal",
+      "programme": "M_immediate_c0",
+      "max_output_error": 0.0,
+      "max_account_error": 5.684341886080802e-15
+    },
+    {
+      "scenario": "nominal",
+      "programme": "M_immediate_c6",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "nominal",
+      "programme": "M_immediate_c11",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "nominal",
+      "programme": "M_immediate_c16",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "more_resets",
+      "programme": "D_locked_c0",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "more_resets",
+      "programme": "D_locked_c6",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "more_resets",
+      "programme": "D_locked_c11",
+      "max_output_error": 0.0,
+      "max_account_error": 1.4210854715202005e-15
+    },
+    {
+      "scenario": "more_resets",
+      "programme": "D_locked_c16",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "more_resets",
+      "programme": "M_locked_c0",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "more_resets",
+      "programme": "M_locked_c6",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "more_resets",
+      "programme": "M_locked_c11",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "more_resets",
+      "programme": "M_locked_c16",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "more_resets",
+      "programme": "M_lag1_c0",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "more_resets",
+      "programme": "M_lag1_c6",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "more_resets",
+      "programme": "M_lag1_c11",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "more_resets",
+      "programme": "M_lag1_c16",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "more_resets",
+      "programme": "M_immediate_c0",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "more_resets",
+      "programme": "M_immediate_c6",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "more_resets",
+      "programme": "M_immediate_c11",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "more_resets",
+      "programme": "M_immediate_c16",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "lower_delivery",
+      "programme": "D_locked_c0",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "lower_delivery",
+      "programme": "D_locked_c6",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "lower_delivery",
+      "programme": "D_locked_c11",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "lower_delivery",
+      "programme": "D_locked_c16",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "lower_delivery",
+      "programme": "M_locked_c0",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "lower_delivery",
+      "programme": "M_locked_c6",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "lower_delivery",
+      "programme": "M_locked_c11",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "lower_delivery",
+      "programme": "M_locked_c16",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "lower_delivery",
+      "programme": "M_lag1_c0",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "lower_delivery",
+      "programme": "M_lag1_c6",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "lower_delivery",
+      "programme": "M_lag1_c11",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "lower_delivery",
+      "programme": "M_lag1_c16",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "lower_delivery",
+      "programme": "M_immediate_c0",
+      "max_output_error": 0.0,
+      "max_account_error": 5.684341886080802e-15
+    },
+    {
+      "scenario": "lower_delivery",
+      "programme": "M_immediate_c6",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "lower_delivery",
+      "programme": "M_immediate_c11",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "lower_delivery",
+      "programme": "M_immediate_c16",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "joint_adverse",
+      "programme": "D_locked_c0",
+      "max_output_error": 0.0,
+      "max_account_error": 1.7763568394002506e-16
+    },
+    {
+      "scenario": "joint_adverse",
+      "programme": "D_locked_c6",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "joint_adverse",
+      "programme": "D_locked_c11",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "joint_adverse",
+      "programme": "D_locked_c16",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "joint_adverse",
+      "programme": "M_locked_c0",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "joint_adverse",
+      "programme": "M_locked_c6",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "joint_adverse",
+      "programme": "M_locked_c11",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "joint_adverse",
+      "programme": "M_locked_c16",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "joint_adverse",
+      "programme": "M_lag1_c0",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "joint_adverse",
+      "programme": "M_lag1_c6",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "joint_adverse",
+      "programme": "M_lag1_c11",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "joint_adverse",
+      "programme": "M_lag1_c16",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "joint_adverse",
+      "programme": "M_immediate_c0",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "joint_adverse",
+      "programme": "M_immediate_c6",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "joint_adverse",
+      "programme": "M_immediate_c11",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    },
+    {
+      "scenario": "joint_adverse",
+      "programme": "M_immediate_c16",
+      "max_output_error": 0.0,
+      "max_account_error": 2.842170943040401e-15
+    }
+  ],
+  "status": "passed"
+}

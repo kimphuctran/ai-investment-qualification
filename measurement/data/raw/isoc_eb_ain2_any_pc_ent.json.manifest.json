@@ -1,0 +1,19 @@
+{
+  "file": "isoc_eb_ain2_any_pc_ent.json",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?lang=en&indic_is=E_AI_TANY&unit=PC_ENT",
+  "retrieved_at_utc": "2026-11-18T19:44:50.306825+00:00",
+  "dataset_updated": "2026-06-15T11:00:00+0200",
+  "bytes": 93006,
+  "sha256": "39422c6ff69a96eb7d171162042292e6fedd0b9b8af1b609571339c7afe30cb5",
+  "headers": {
+    "date": "Wed, 18 Nov 2026 19:44:50 GMT",
+    "content-type": "application/json",
+    "access-control-allow-headers": "Content-Type, Accept, X-Requested-With",
+    "access-control-allow-methods": "GET",
+    "access-control-allow-origin": "*",
+    "x-envoy-upstream-service-time": "73",
+    "server": "envoy",
+    "connection": "close",
+    "transfer-encoding": "chunked"
+  }
+}

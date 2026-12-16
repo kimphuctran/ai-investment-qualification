@@ -1,0 +1,20 @@
+{
+  "id": "more_resets__M_lag1_c0__eta0__nominal__rollout",
+  "stage": "validation",
+  "scenario": "more_resets",
+  "programme": "M_lag1_c0",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "rollout",
+  "n": 4096,
+  "runtime_seconds": 57.34653392598375,
+  "objective": 5.740978621848797,
+  "qualified_service": 5.740978621848797,
+  "uniform_service": 5.153740776909722,
+  "salvage": 0.0,
+  "paid": 20.828859908300263,
+  "free_budget": 0.7711400916997385,
+  "blocked": 9.4542429440736e-18,
+  "effort": 21.123344476195133,
+  "released": 3.2912572791997388
+}

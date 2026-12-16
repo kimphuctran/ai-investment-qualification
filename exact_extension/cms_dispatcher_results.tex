@@ -1,0 +1,60 @@
+\subsection{Independent dispatcher validation}
+\label{sec:dispatcher_validation}
+
+The portfolio dispatcher is assessed against the independently computed optimum
+on the three-cohort instance. The assessment retains locked commitments, which
+give the same feasible actions under integer and continuous free reserves and
+therefore remove cash-mesh approximation from this comparison. Each of 14 cells
+uses 4,096 independent simulated trajectories and eight planning paths per
+decision. The cells cover two actual environments, three instrument families and
+two terminal coefficients, with two additional nominal-planner evaluations under
+the adverse environment. The same exogenous random numbers are used across cells
+to permit paired comparisons. Oracle action values are evaluated only after the
+dispatcher has chosen its portfolio.
+
+For a realised state and chosen action, the difference between the exact Bellman
+value and that action's exact Bellman value is nonnegative. The expected sum of
+these residuals equals the dispatcher's expected loss relative to the exact
+optimum. We estimate this sum along each trajectory, reducing the variance that
+would arise from subtracting realised returns. The Monte Carlo standard errors
+in Table~\ref{tab:dispatcher_validation} refer to this loss estimator; they are
+not errors in the exact optimum.
+
+\begin{table}[t]
+\centering
+\caption{Dispatcher loss against exact optimisation with both capital instruments
+available. The terminal coefficient is fixed within each comparison; all cells
+use locked commitments. Relative loss is the estimated loss divided by the
+corresponding optimum.}
+\label{tab:dispatcher_validation}
+\small
+\begin{tabular}{lr l rrrr}
+\toprule
+Actual model & $\eta$ & Planning model & Optimum & Loss & MCSE & Loss (\%)\\
+\midrule
+Nominal & 0 & Correct model & 4.041375 & 0.039927 & 0.000485 & 0.988 \\
+Nominal & 2 & Correct model & 5.802840 & 0.059119 & 0.000718 & 1.019 \\
+Joint adverse & 0 & Correct model & 3.242952 & 0.020697 & 0.000495 & 0.638 \\
+Joint adverse & 0 & Nominal model & 3.242952 & 0.044804 & 0.000665 & 1.382 \\
+Joint adverse & 2 & Correct model & 4.689017 & 0.077313 & 0.000847 & 1.649 \\
+Joint adverse & 2 & Nominal model & 4.689017 & 0.081629 & 0.000885 & 1.741 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The nominal unrestricted dispatcher has estimated relative loss 0.988\% at
+$\eta=0$ and 1.019\% at $\eta=2$. Under adverse mechanics, its relative loss at
+$\eta=0$ is 0.638\% when supplied the correct model and 1.382\% when supplied the
+nominal model. These comparisons separate approximation of the known decision
+problem from an incorrect planning model. Across the 12 correctly specified
+cells, relative loss ranges from 0.290\% to 2.003\%. The assessment establishes
+small-instance performance for this dispatcher and does not provide a global
+optimality guarantee for the 27-cohort application.
+
+For each of the 12 model, instrument-family and terminal-value combinations,
+terminal choices are also checked on all 2,625 physical-state and integer-budget
+pairs. The expected value supplied for a selected portfolio agrees with complete
+transition enumeration to within $1.34\times10^{-15}$. With $\eta=0$, the review
+rule is exact. The restricted terminal menu also happens to attain the optimum
+for every tested three-cohort state at $\eta=2$; this finite-state finding does
+not make that menu exact for larger portfolios.

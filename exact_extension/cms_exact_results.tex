@@ -1,0 +1,149 @@
+\subsection{Settlement, terminal value and instrument choice}
+\label{sec:exact_settlement}
+
+The exact three-cohort experiment separates contractual effects from approximate
+dispatch. The initial engineering and qualification stocks equal one, the horizon
+contains six decision periods, one intervention is available per period and the
+initial reserve is 2.4 resource units. Every matched grant reserves its maximum
+liability before the contribution response is known. Unused liabilities are
+either retained to the horizon, released after one additional period, or released
+at the end of the allocation period. Prompt settlement therefore makes funds
+available at the next decision; it cannot finance another intervention in the
+same period.
+
+Cash is conservatively discretised with increment $\Delta_b=0.04$. The stage-game
+coefficients are interpreted as their stated decimal rationals, and exact rational
+arithmetic determines each ceiling $\Delta_b\lceil A/\Delta_b\rceil$. Actual payments
+remain separate from the rounded charge. Backward induction enumerates the
+stochastic transitions on 375 reachable engineering, qualification and exposure
+states, together with free reserve and any pending settlement. Independent forward
+occupancy propagation reconstructs the values and financial accounts. The retained
+nominal optimum, 4.041375355, is reproduced; the largest backward and forward value
+discrepancy across the mechanism panel is $3.56\times10^{-15}$.
+
+\begin{table}[t]
+\centering
+\caption{Exact nominal outcomes under alternative settlement rules, with zero
+terminal value. Payments use the original resource units; the objective is
+exposure-weighted qualified service.}
+\label{tab:exact_settlement}
+\begin{tabular}{llrrr}
+\toprule
+Instrument family & Settlement & Service & Actual payment & Matched grants\\
+\midrule
+Unrestricted & Locked & 4.041375 & 1.912742 & 1.0000 \\
+Unrestricted & One-period lag & 4.094147 & 1.997906 & 1.7446 \\
+Unrestricted & Prompt & 4.102581 & 2.060359 & 2.0746 \\
+Direct only & Locked & 4.004923 & 2.160729 & 0.0000 \\
+Direct only & One-period lag & 4.004923 & 2.160729 & 0.0000 \\
+Direct only & Prompt & 4.004923 & 2.160729 & 0.0000 \\
+Matching only & Locked & 4.023304 & 1.684600 & 1.4000 \\
+Matching only & One-period lag & 4.087232 & 1.871014 & 1.7521 \\
+Matching only & Prompt & 4.102048 & 2.051345 & 2.0746 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Prompt settlement raises unrestricted optimal service from 4.041375 to 4.102581,
+an increase of approximately 1.51\%. Expected matched interventions rise from
+1.0000 to 2.0746, while actual payments rise from 1.912742 to 2.060359. The gain
+therefore reflects the ability to reuse previously unavailable reserve, accompanied
+by additional expenditure. It is not a reduction in the actual cost of a given
+portfolio. A full additional settlement period yields service 4.094147. Direct-only
+programmes are invariant to settlement because they have no unused matching
+liability to release.
+
+The mechanism panel crosses three delivery coefficients $(0.45,0.8,1.2)$, five
+invalidation probabilities $(0,0.08,0.15,0.22,0.35)$ and three terminal coefficients
+$\eta\in\{0,0.5,2\}$. Terminal value is
+$\eta\sum_i\bar w_i x_{iT}/2$, with the fixed reference weights $\bar w_i$; it values
+retained engineering stock in the same objective units and does not represent an
+estimated resale price. Each of the 45 parameter combinations is solved under
+three settlement rules and three instrument families, giving 405 optimisation
+cells. The unrestricted family includes both capital instruments, whereas the two
+restricted families permit direct grants only or matched grants only, together
+with reviews and waiting.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{settlement_policy_regions.pdf}
+\caption{Instrument-choice regions in the exact three-cohort model. Positive
+values favour matching-only programmes; negative values favour direct-only
+programmes. The figure uses the refined cash increment $\Delta_b=0.01$ and one
+common colour scale. Prompt-settlement cells show the lower endpoint of the
+continuous-cash difference bracket. The full numerical brackets accompany the
+replication data.}
+\label{fig:settlement_regions}
+\end{figure}
+
+In 13 of the 45 parameter combinations, matching-only investment has
+lower optimal value under locked commitments but higher value after prompt
+settlement. These reversals also hold when the matching value is replaced by its
+conservative continuous-cash lower bound at $\Delta_b=0.01$. The count describes
+the experimental grid, not a probability that one instrument is preferable.
+Figure~\ref{fig:settlement_regions} shows that the comparison depends jointly on
+delivery, invalidation and terminal valuation. A recommendation for or against
+matching without specifying settlement therefore leaves a consequential part of
+the investment contract undefined.
+
+Cash increments of 0.04, 0.02 and 0.01 are compared in 108 selected nominal and
+joint-adverse cells. The analytic cash-mesh comparison bounds the continuous-cash
+value between the discretised value at $B$ and the same model at
+$B+\max(0,T-1-\ell)\Delta_b$, where $\ell$ is the additional settlement lag; locked
+commitments require no budget correction. Within these selected cells, at
+$\Delta_b=0.01$, the largest bracket width is 0.002882 objective units.
+Across the separate 45-combination policy-region panel, the largest prompt
+matching bracket width is 0.014454; every sign is resolved by its bracket.
+For unrestricted nominal investment
+with zero terminal value, prompt settlement gives the numerical bracket
+$[4.102581,4.103210]$, while the one-period-lag bracket collapses numerically at
+4.094147. The displayed endpoints are numerical evaluations of analytic bounds,
+not interval-arithmetic certificates for floating-point evaluation.
+
+Positive terminal value changes the final action problem, so final-period grants
+remain in the action set. In the nominal unrestricted case with $\eta=2$, qualified
+service is 4.041050 under locked commitments and 4.102272 under prompt settlement;
+the corresponding expected terminal stocks are 0.880895 and 0.896807. Objective
+values are compared within a fixed $\eta$, since changing $\eta$ changes the public
+valuation of retained stock. The small service reductions relative to $\eta=0$
+reflect this trade-off, rather than a deterioration of the optimum for an unchanged
+objective.
+
+\subsection{Separating model error from dispatch approximation}
+\label{sec:exact_misspecification}
+
+Three exact planning policies are obtained under nominal mechanics, increased
+invalidation $(p=0.22)$, and a joint-adverse model
+$(\lambda,c,\sigma,p)=(0.45,1.6,0.05,0.22)$. Every policy is then evaluated under
+all three actual models, while observing the realised engineering state,
+qualification, free reserve and settlement queue. The environment is fixed within
+each evaluation; it does not switch adversarially at every state. All 243
+policy and environment evaluations integrate their transition probabilities, so the
+reported differences contain no Monte Carlo selection noise.
+
+\begin{table}[t]
+\centering
+\caption{Exact regret of nominal planning and finite-policy minimax regret.
+The instrument family is unrestricted and $\eta=0$. Each regret is relative to the
+correct-model optimum for the same settlement rule.}
+\label{tab:exact_model_error}
+\begin{tabular}{lrrlr}
+\toprule
+Settlement & Higher invalidation & Joint adverse & Selected planner & Worst regret\\
+\midrule
+Locked & 0.026909 & 0.038838 & Higher invalidation & 0.036452 \\
+One-period lag & 0.009851 & 0.008816 & Nominal & 0.009851 \\
+Prompt & 0.017536 & 0.012881 & Nominal & 0.017536 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Under locked commitments, a nominally optimised policy loses 0.026909 service units
+when invalidation increases and 0.038838 under joint-adverse mechanics. These losses
+arise even with exact optimisation of the planning model. A separate finite-policy
+comparison minimises maximum regret among the three planning policies over the
+three evaluation models. With locked commitments it selects the higher-invalidation
+planner and lowers maximum regret to 0.036452. With a one-period settlement lag or
+prompt settlement, the nominal planner is selected instead. Robustness is thus a
+property of the policy, contract and uncertainty set jointly; selecting the most
+adverse planning model is not generally the minimax-regret decision.

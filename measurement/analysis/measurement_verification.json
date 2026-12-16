@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "raw_and_metadata_files_verified": 9,
+  "source_hashes": [
+    {
+      "file": "data/raw/isoc_eb_ai_any_pc_ent.json",
+      "sha256": "f5f6d136c4ed04923d17a63c4b0b23d6999e7a4774450709ae214c24b7674357"
+    },
+    {
+      "file": "data/raw/isoc_eb_ai_generative_images_pc_ent.json",
+      "sha256": "f9912244078a36981a895e8d49c6d18e5d8ae62369fc2c9ec11838b8b8e8b2b1"
+    },
+    {
+      "file": "data/raw/isoc_eb_ai_machine_learning_pc_ent.json",
+      "sha256": "b0233a71ceb85167a36941ef8661a1e01cf33879bac21d31754100fcf56f88d0"
+    },
+    {
+      "file": "data/raw/isoc_eb_ain2_any_pc_ent.json",
+      "sha256": "39422c6ff69a96eb7d171162042292e6fedd0b9b8af1b609571339c7afe30cb5"
+    },
+    {
+      "file": "data/raw/sbs_sc_ovw_2024_small_counts.json",
+      "sha256": "bdc2c9e5667c922081fff0faadbbd3c817c89245cad173556a2c9c07ce09059d"
+    },
+    {
+      "file": "data/raw/sbs_sc_ovw_size_availability_check.json",
+      "sha256": "abeae2cb4547c9fc39f8298a23648dbded1d71919898341a0a1a99409b69a08a"
+    },
+    {
+      "file": "data/metadata/ai_news_20251211.html",
+      "sha256": "4c42d29310ff5662afb77c0d88cba7cca5072be4e986b3fb606bbea32da4b8de"
+    },
+    {
+      "file": "data/metadata/isoc_e_esms.html",
+      "sha256": "e2b271b22773af6ce3b83246729d4e5254e64586ee4cdf638eb7a739222e88ed"
+    },
+    {
+      "file": "data/metadata/sbs_esms.html",
+      "sha256": "26c70557b455357b64c8e6d3289b3f8db55e18794e30bbcbd9c716af0cee274c"
+    }
+  ],
+  "all_input_fields_exactly_equal": true,
+  "max_reference_weight_absolute_difference": 0.0,
+  "country_table_exactly_equal": true,
+  "country_table_rows": 27,
+  "complete_enterprise_count_countries": 19,
+  "suppressed_enterprise_count_components": 16,
+  "direct_10_49_count_available": false,
+  "frozen_input_sha256": "8d7deee92ab1303e77d41f914c9c0bf745f10f71d213ed14ad510b735d3ad060",
+  "scope": "Reconstruction of the retained vintage; no refresh or parameter fitting"
+}

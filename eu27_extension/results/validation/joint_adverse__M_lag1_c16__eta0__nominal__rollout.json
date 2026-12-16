@@ -1,0 +1,20 @@
+{
+  "id": "joint_adverse__M_lag1_c16__eta0__nominal__rollout",
+  "stage": "validation",
+  "scenario": "joint_adverse",
+  "programme": "M_lag1_c16",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "rollout",
+  "n": 4096,
+  "runtime_seconds": 73.35733534400424,
+  "objective": 4.443796065154162,
+  "qualified_service": 4.443796065154162,
+  "uniform_service": 4.007536711516204,
+  "salvage": 0.0,
+  "paid": 21.119347298330204,
+  "free_budget": 0.48065270166979934,
+  "blocked": 5.898059818321145e-18,
+  "effort": 25.049818825782538,
+  "released": 2.493933951669799
+}

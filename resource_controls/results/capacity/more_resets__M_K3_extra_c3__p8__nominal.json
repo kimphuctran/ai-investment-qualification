@@ -1,0 +1,29 @@
+{
+  "id": "more_resets__M_K3_extra_c3__p8__nominal",
+  "stage": "capacity",
+  "scenario": "more_resets",
+  "programme": {
+    "id": "M_K3_extra_c3",
+    "capital": "match",
+    "settlement": "immediate",
+    "capacity_cost": 3,
+    "extra_review_slots": 3,
+    "shared_slots": 3,
+    "gross_budget": 54.0
+  },
+  "paths": 8,
+  "informed": false,
+  "nested": false,
+  "n": 1024,
+  "runtime_seconds": 70.0523487670016,
+  "max_ledger_error": 5.684341886080802e-15,
+  "objective": 5.612877961903384,
+  "qualified_service": 5.612877961903384,
+  "uniform_service": 4.923755787037036,
+  "salvage": 0.0,
+  "paid": 20.86153946596199,
+  "free_budget": 0.7384605340380139,
+  "blocked": 0.0,
+  "effort": 21.43039497075817,
+  "released": 2.575179284038015
+}

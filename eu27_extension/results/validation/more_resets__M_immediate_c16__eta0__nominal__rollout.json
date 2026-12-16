@@ -1,0 +1,20 @@
+{
+  "id": "more_resets__M_immediate_c16__eta0__nominal__rollout",
+  "stage": "validation",
+  "scenario": "more_resets",
+  "programme": "M_immediate_c16",
+  "eta": 0.0,
+  "informed": false,
+  "mode": "rollout",
+  "n": 4096,
+  "runtime_seconds": 62.32863775300575,
+  "objective": 5.0468674879917526,
+  "qualified_service": 5.0468674879917526,
+  "uniform_service": 4.5754213686342595,
+  "salvage": 0.0,
+  "paid": 21.31804226861938,
+  "free_budget": 0.28195773138062585,
+  "blocked": 0.0,
+  "effort": 21.63290540894129,
+  "released": 1.536059293880626
+}
