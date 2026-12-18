@@ -12,6 +12,14 @@ This archive contains the numerical models, retained public observations,
 experimental protocols and results supporting the manuscript and Online
 Resource 1. Reproduction uses local data; internet access is unnecessary.
 
+## Results dashboard
+
+[Open the offline dashboard](docs/results-dashboard.html) after cloning or downloading the repository. The report runs in a local browser without a server.
+
+![Running results dashboard](docs/images/interface.webp)
+
+The view presents the retained programme comparisons and prospective paths from the EU27 extension. These are outputs of the specified models and scenarios, not country-level causal effects. The manuscript's original fixed revision remains the replication reference; the manifest on this branch accounts for current documentation.
+
 ## Repository and version
 
 **Version:** 1.0.0  
