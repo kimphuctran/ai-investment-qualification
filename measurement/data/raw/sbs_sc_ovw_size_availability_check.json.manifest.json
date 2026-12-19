@@ -1,7 +1,0 @@
-{
-  "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?lang=en&indic_sbs=ENT_NR&time=2024&geo=BE&nace_r2=S951",
-  "retrieved_at_utc": "2026-11-18T21:41:21.795626+00:00",
-  "sha256": "abeae2cb4547c9fc39f8298a23648dbded1d71919898341a0a1a99409b69a08a",
-  "bytes": 3347,
-  "dataset_updated": "2026-09-30T11:00:00+0200"
-}

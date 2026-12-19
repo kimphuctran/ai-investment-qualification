@@ -1,4 +1,0 @@
-dataset_code,dimension,missing_selection,reason,handling
-isoc_eb_ai / isoc_eb_ain2,year,2022,AI module not collected/published in this year,"No synthetic row, zero, interpolation or imputation"
-isoc_eb_ain2,size_emp,10-49;50-249;GE250 within manufacturing C,The public activity dataset contains only GE10,Manufacturing retained separately; no industry-by-size cross-tab inferred
-isoc_eb_ai,indicator/year,"E_AI_TPVSG in 2021,2023,2024",Picture/video/audio generation first collected separately in 2025,Export 2025 observations only; earlier absence is not zero usage

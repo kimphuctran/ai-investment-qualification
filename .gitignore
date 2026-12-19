@@ -1,16 +1,13 @@
-# Local Python and editor state; retained experiment results remain tracked.
 __pycache__/
 *.py[cod]
 .venv/
 venv/
-.env
-.env.*
-.ipynb_checkpoints/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
 .DS_Store
-Thumbs.db
-*.swp
-*.swo
-*~
+.ipynb_checkpoints/
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.toc

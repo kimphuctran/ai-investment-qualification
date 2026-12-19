@@ -1,9 +1,0 @@
-{
-  "combinations": 45,
-  "locked_to_prompt_reversals_supported_by_continuous_budget_brackets": 13,
-  "prompt_sign_unresolved_by_bracket": 0,
-  "largest_prompt_bracket_width": 0.014454028920858342,
-  "elapsed_seconds": 7.393118302999937,
-  "interpretation": "Design counts, not probabilities. Brackets are analytic continuous-budget bounds evaluated using float64 Bellman sums.",
-  "numerical_check_tolerance": 1e-10
-}

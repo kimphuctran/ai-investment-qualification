@@ -1,27 +1,12 @@
 cff-version: 1.2.0
-message: >-
-  If you use these replication materials, please cite this software using the
-  metadata below and identify the exact Git commit used.
+message: "Please cite the software version and exact Git commit used in your reproduction."
 type: software
-title: "Public investment under revocable qualification: Replication code and data"
-version: "1.0.0"
-date-released: "2026-12-16"
+title: "Public AI investment under revocable qualification: Commitment, co-financing and review capacity - replication code and data"
 authors:
   - family-names: Tran
     given-names: Kim Phuc
-    email: kim-phuc.tran@ensait.fr
+    orcid: "https://orcid.org/0000-0002-6005-1497"
+version: 2.0.0
+date-released: 2026-12-19
 repository-code: "https://github.com/kimphuctran/ai-investment-qualification"
-url: "https://github.com/kimphuctran/ai-investment-qualification"
-keywords:
-  - public investment
-  - strategic co-financing
-  - revocable qualification
-  - dynamic programming
-  - simulation
-  - reproducibility
-abstract: >-
-  Replication code, retained Eurostat observations, experimental protocols and
-  numerical results for a finite-horizon model of public investment under
-  strategic co-financing, revocable qualification and scarce review capacity.
-  The package includes exact small-instance calculations and EU27 simulation
-  experiments.
+url: "https://github.com/kimphuctran/ai-investment-qualification/tree/master/qualification_contracts"
