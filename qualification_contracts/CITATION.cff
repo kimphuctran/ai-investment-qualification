@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the software version and exact Git commit used in your reproduction."
+type: software
+title: "Public AI investment under revocable qualification: Commitment, co-financing and review capacity - replication code and data"
+authors:
+  - family-names: Tran
+    given-names: Kim Phuc
+    orcid: "https://orcid.org/0000-0002-6005-1497"
+version: 2.0.0
+date-released: 2026-12-19
+repository-code: "https://github.com/kimphuctran/ai-investment-qualification"
+url: "https://github.com/kimphuctran/ai-investment-qualification/tree/master/qualification_contracts"

@@ -1,0 +1,178 @@
+{
+  "scope": "Fixed known shock law; one aggregate financing inequality; fixed project set",
+  "models": 24,
+  "feasible_LP_comparisons": 120,
+  "infeasibility_checks": 24,
+  "max_objective_discrepancy": 4.654054919228656e-13,
+  "max_number_active_priority_orders": 2,
+  "instances": [
+    {
+      "instance": 0,
+      "capacity": 1,
+      "crossings": 11,
+      "candidate_orders": 13,
+      "full_permutations": 720
+    },
+    {
+      "instance": 1,
+      "capacity": 2,
+      "crossings": 2,
+      "candidate_orders": 4,
+      "full_permutations": 720
+    },
+    {
+      "instance": 2,
+      "capacity": 3,
+      "crossings": 2,
+      "candidate_orders": 4,
+      "full_permutations": 720
+    },
+    {
+      "instance": 3,
+      "capacity": 4,
+      "crossings": 12,
+      "candidate_orders": 13,
+      "full_permutations": 720
+    },
+    {
+      "instance": 4,
+      "capacity": 1,
+      "crossings": 4,
+      "candidate_orders": 5,
+      "full_permutations": 720
+    },
+    {
+      "instance": 5,
+      "capacity": 2,
+      "crossings": 3,
+      "candidate_orders": 5,
+      "full_permutations": 720
+    },
+    {
+      "instance": 6,
+      "capacity": 3,
+      "crossings": 8,
+      "candidate_orders": 10,
+      "full_permutations": 720
+    },
+    {
+      "instance": 7,
+      "capacity": 4,
+      "crossings": 6,
+      "candidate_orders": 7,
+      "full_permutations": 720
+    },
+    {
+      "instance": 8,
+      "capacity": 1,
+      "crossings": 9,
+      "candidate_orders": 11,
+      "full_permutations": 720
+    },
+    {
+      "instance": 9,
+      "capacity": 2,
+      "crossings": 8,
+      "candidate_orders": 10,
+      "full_permutations": 720
+    },
+    {
+      "instance": 10,
+      "capacity": 3,
+      "crossings": 7,
+      "candidate_orders": 8,
+      "full_permutations": 720
+    },
+    {
+      "instance": 11,
+      "capacity": 4,
+      "crossings": 10,
+      "candidate_orders": 12,
+      "full_permutations": 720
+    },
+    {
+      "instance": 12,
+      "capacity": 1,
+      "crossings": 9,
+      "candidate_orders": 10,
+      "full_permutations": 720
+    },
+    {
+      "instance": 13,
+      "capacity": 2,
+      "crossings": 8,
+      "candidate_orders": 10,
+      "full_permutations": 720
+    },
+    {
+      "instance": 14,
+      "capacity": 3,
+      "crossings": 5,
+      "candidate_orders": 7,
+      "full_permutations": 720
+    },
+    {
+      "instance": 15,
+      "capacity": 4,
+      "crossings": 4,
+      "candidate_orders": 6,
+      "full_permutations": 720
+    },
+    {
+      "instance": 16,
+      "capacity": 1,
+      "crossings": 6,
+      "candidate_orders": 8,
+      "full_permutations": 720
+    },
+    {
+      "instance": 17,
+      "capacity": 2,
+      "crossings": 3,
+      "candidate_orders": 5,
+      "full_permutations": 720
+    },
+    {
+      "instance": 18,
+      "capacity": 3,
+      "crossings": 4,
+      "candidate_orders": 6,
+      "full_permutations": 720
+    },
+    {
+      "instance": 19,
+      "capacity": 4,
+      "crossings": 5,
+      "candidate_orders": 7,
+      "full_permutations": 720
+    },
+    {
+      "instance": 20,
+      "capacity": 1,
+      "crossings": 7,
+      "candidate_orders": 9,
+      "full_permutations": 720
+    },
+    {
+      "instance": 21,
+      "capacity": 2,
+      "crossings": 7,
+      "candidate_orders": 9,
+      "full_permutations": 720
+    },
+    {
+      "instance": 22,
+      "capacity": 3,
+      "crossings": 5,
+      "candidate_orders": 7,
+      "full_permutations": 720
+    },
+    {
+      "instance": 23,
+      "capacity": 4,
+      "crossings": 8,
+      "candidate_orders": 9,
+      "full_permutations": 720
+    }
+  ]
+}

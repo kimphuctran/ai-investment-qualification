@@ -1,0 +1,111 @@
+{
+  "projects": 27,
+  "enumerated_latent_scenarios": 64,
+  "unique_revocation_sets": 63,
+  "frontier_problems": 84,
+  "LP_matches": 84,
+  "max_objective_difference": 6.031286581276163e-14,
+  "max_budget_violation": 3.552713678800501e-15,
+  "max_IC_residual": 0.0,
+  "max_priorities_enumerated": 329,
+  "two_priority_contracts": 55,
+  "grant_savings_by_alignment_and_capacity": [
+    {
+      "alignment": "aligned",
+      "K": 1,
+      "grant_social_priority": 11.42964937860923,
+      "grant_minimum": 11.42964937860923,
+      "grant_saving_available": 0.0,
+      "grant_saving_pct_of_social": 0.0
+    },
+    {
+      "alignment": "aligned",
+      "K": 3,
+      "grant_social_priority": 10.352108030736739,
+      "grant_minimum": 10.343473447342276,
+      "grant_saving_available": 0.008634583394462325,
+      "grant_saving_pct_of_social": 0.08340893824547752
+    },
+    {
+      "alignment": "aligned",
+      "K": 6,
+      "grant_social_priority": 9.002159235385108,
+      "grant_minimum": 8.997031008661661,
+      "grant_saving_available": 0.005128226723446261,
+      "grant_saving_pct_of_social": 0.05696662977576044
+    },
+    {
+      "alignment": "aligned",
+      "K": 9,
+      "grant_social_priority": 8.014114145506461,
+      "grant_minimum": 8.013984285857477,
+      "grant_saving_available": 0.00012985964898426516,
+      "grant_saving_pct_of_social": 0.001620386815392165
+    },
+    {
+      "alignment": "permuted",
+      "K": 1,
+      "grant_social_priority": 11.729364032462765,
+      "grant_minimum": 11.534125694670767,
+      "grant_saving_available": 0.19523833779199862,
+      "grant_saving_pct_of_social": 1.664526203225063
+    },
+    {
+      "alignment": "permuted",
+      "K": 3,
+      "grant_social_priority": 10.870726008072857,
+      "grant_minimum": 10.398203576499196,
+      "grant_saving_available": 0.4725224315736618,
+      "grant_saving_pct_of_social": 4.346742169959536
+    },
+    {
+      "alignment": "permuted",
+      "K": 6,
+      "grant_social_priority": 9.571419568291443,
+      "grant_minimum": 9.006851956008365,
+      "grant_saving_available": 0.5645676122830778,
+      "grant_saving_pct_of_social": 5.898473139276002
+    },
+    {
+      "alignment": "permuted",
+      "K": 9,
+      "grant_social_priority": 8.292640230431504,
+      "grant_minimum": 8.006788030945474,
+      "grant_saving_available": 0.2858521994860297,
+      "grant_saving_pct_of_social": 3.4470589769110904
+    },
+    {
+      "alignment": "opposed",
+      "K": 1,
+      "grant_social_priority": 11.796946972110767,
+      "grant_minimum": 11.474775014350767,
+      "grant_saving_available": 0.3221719577600002,
+      "grant_saving_pct_of_social": 2.7309774174763084
+    },
+    {
+      "alignment": "opposed",
+      "K": 3,
+      "grant_social_priority": 11.11418931236726,
+      "grant_minimum": 10.368749184620306,
+      "grant_saving_available": 0.7454401277469547,
+      "grant_saving_pct_of_social": 6.70710302655606
+    },
+    {
+      "alignment": "opposed",
+      "K": 6,
+      "grant_social_priority": 9.798194956998891,
+      "grant_minimum": 8.980286846201107,
+      "grant_saving_available": 0.8179081107977844,
+      "grant_saving_pct_of_social": 8.347538647550069
+    },
+    {
+      "alignment": "opposed",
+      "K": 9,
+      "grant_social_priority": 8.404075402525537,
+      "grant_minimum": 7.994914329991875,
+      "grant_saving_available": 0.40916107253366185,
+      "grant_saving_pct_of_social": 4.86860306382667
+    }
+  ],
+  "scope": "all calculations exact for the enumerated finite probability law up to floating-point solver tolerances; mechanism inputs are not estimated"
+}

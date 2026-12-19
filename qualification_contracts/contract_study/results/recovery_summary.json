@@ -1,0 +1,32 @@
+{
+  "projects": 27,
+  "H": 9,
+  "K": 3,
+  "scenarios": 64,
+  "LP_comparisons": 3,
+  "maximum_objective_error": 3.907985046680551e-14,
+  "contracts": [
+    {
+      "theta": 0.0,
+      "budget": 76.91493140921106,
+      "grant_total": 72.86493140921108,
+      "private_contributions": 230.88506859078896,
+      "cumulative_public_service": 8.486390033513045
+    },
+    {
+      "theta": 0.5,
+      "budget": 77.73462963747447,
+      "grant_total": 73.68462963747443,
+      "private_contributions": 230.06537036252556,
+      "cumulative_public_service": 8.596987023652794
+    },
+    {
+      "theta": 1.0,
+      "budget": 78.55432786573787,
+      "grant_total": 74.50432786573785,
+      "private_contributions": 229.24567213426215,
+      "cumulative_public_service": 8.618531107853395
+    }
+  ],
+  "interpretation": "One initial correlated invalidation and no new loss during the nine-period episode. Perfect unit-duration review. Conditional prospective trajectories, not national forecasts. Each curve reports its own full grant and capacity budget."
+}

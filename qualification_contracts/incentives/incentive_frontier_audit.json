@@ -1,0 +1,686 @@
+{
+  "parity": {
+    "even": {
+      "marginals": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "pair_joint_probabilities": {
+        "1,2": 0.25,
+        "1,3": 0.25,
+        "2,3": 0.25
+      },
+      "shannon_entropy_bits": 2.0,
+      "capacity": {
+        "0": {
+          "formula_grant": 1.5,
+          "LP": {
+            "minimum_grant": 1.5,
+            "grants": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "qualification_probabilities": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "private_surplus": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "strict_0_01": {
+            "minimum_grant": 1.53,
+            "grants": [
+              0.51,
+              0.51,
+              0.51
+            ],
+            "qualification_probabilities": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "private_surplus": [
+              0.010000000000000009,
+              0.010000000000000009,
+              0.010000000000000009
+            ]
+          }
+        },
+        "1": {
+          "formula_grant": 0.75,
+          "LP": {
+            "minimum_grant": 0.75,
+            "grants": [
+              -0.0,
+              0.25,
+              0.5
+            ],
+            "qualification_probabilities": [
+              1.0,
+              0.75,
+              0.5
+            ],
+            "private_surplus": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "strict_0_01": {
+            "minimum_grant": 0.78,
+            "grants": [
+              0.010000000000000009,
+              0.26,
+              0.51
+            ],
+            "qualification_probabilities": [
+              1.0,
+              0.75,
+              0.5
+            ],
+            "private_surplus": [
+              0.010000000000000009,
+              0.010000000000000009,
+              0.010000000000000009
+            ]
+          }
+        },
+        "2": {
+          "formula_grant": 0.0,
+          "LP": {
+            "minimum_grant": 0.0,
+            "grants": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "qualification_probabilities": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "private_surplus": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "strict_0_01": {
+            "minimum_grant": 0.030000000000000027,
+            "grants": [
+              0.010000000000000009,
+              0.010000000000000009,
+              0.010000000000000009
+            ],
+            "qualification_probabilities": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "private_surplus": [
+              0.010000000000000009,
+              0.010000000000000009,
+              0.010000000000000009
+            ]
+          }
+        },
+        "3": {
+          "formula_grant": 0.0,
+          "LP": {
+            "minimum_grant": 0.0,
+            "grants": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "qualification_probabilities": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "private_surplus": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "strict_0_01": {
+            "minimum_grant": 0.030000000000000027,
+            "grants": [
+              0.010000000000000009,
+              0.010000000000000009,
+              0.010000000000000009
+            ],
+            "qualification_probabilities": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "private_surplus": [
+              0.010000000000000009,
+              0.010000000000000009,
+              0.010000000000000009
+            ]
+          }
+        }
+      },
+      "extra_slot_cost": 0.5,
+      "grant_saving_K1_to_K2": 0.75,
+      "buy_second_slot": true
+    },
+    "odd": {
+      "marginals": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "pair_joint_probabilities": {
+        "1,2": 0.25,
+        "1,3": 0.25,
+        "2,3": 0.25
+      },
+      "shannon_entropy_bits": 2.0,
+      "capacity": {
+        "0": {
+          "formula_grant": 1.5,
+          "LP": {
+            "minimum_grant": 1.5,
+            "grants": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "qualification_probabilities": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "private_surplus": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "strict_0_01": {
+            "minimum_grant": 1.53,
+            "grants": [
+              0.51,
+              0.51,
+              0.51
+            ],
+            "qualification_probabilities": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "private_surplus": [
+              0.010000000000000009,
+              0.010000000000000009,
+              0.010000000000000009
+            ]
+          }
+        },
+        "1": {
+          "formula_grant": 0.5,
+          "LP": {
+            "minimum_grant": 0.5,
+            "grants": [
+              -0.0,
+              0.25,
+              0.25
+            ],
+            "qualification_probabilities": [
+              1.0,
+              0.75,
+              0.75
+            ],
+            "private_surplus": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "strict_0_01": {
+            "minimum_grant": 0.53,
+            "grants": [
+              0.010000000000000009,
+              0.26,
+              0.26
+            ],
+            "qualification_probabilities": [
+              1.0,
+              0.75,
+              0.75
+            ],
+            "private_surplus": [
+              0.010000000000000009,
+              0.010000000000000009,
+              0.010000000000000009
+            ]
+          }
+        },
+        "2": {
+          "formula_grant": 0.25,
+          "LP": {
+            "minimum_grant": 0.25,
+            "grants": [
+              0.25,
+              -0.0,
+              -0.0
+            ],
+            "qualification_probabilities": [
+              0.75,
+              1.0,
+              1.0
+            ],
+            "private_surplus": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "strict_0_01": {
+            "minimum_grant": 0.28,
+            "grants": [
+              0.26,
+              0.010000000000000009,
+              0.010000000000000009
+            ],
+            "qualification_probabilities": [
+              0.75,
+              1.0,
+              1.0
+            ],
+            "private_surplus": [
+              0.010000000000000009,
+              0.010000000000000009,
+              0.010000000000000009
+            ]
+          }
+        },
+        "3": {
+          "formula_grant": 0.0,
+          "LP": {
+            "minimum_grant": 0.0,
+            "grants": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "qualification_probabilities": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "private_surplus": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "strict_0_01": {
+            "minimum_grant": 0.030000000000000027,
+            "grants": [
+              0.010000000000000009,
+              0.010000000000000009,
+              0.010000000000000009
+            ],
+            "qualification_probabilities": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "private_surplus": [
+              0.010000000000000009,
+              0.010000000000000009,
+              0.010000000000000009
+            ]
+          }
+        }
+      },
+      "extra_slot_cost": 0.5,
+      "grant_saving_K1_to_K2": 0.25,
+      "buy_second_slot": false
+    }
+  },
+  "random_checks": {
+    "seed": 20261219,
+    "LP_instances": 200,
+    "maximum_formula_LP_error": 5.329070518200751e-15,
+    "maximum_capacity_marginal_error": 1.7763568394002505e-15
+  },
+  "limited_commitment": {
+    "type": "constructed two-stage limited-commitment example",
+    "parameters": {
+      "high_probability": 0.5,
+      "qualification_loss_probability": 1.0,
+      "private_return": 0.4,
+      "private_cost": 0.3,
+      "high_social_value": 6.0,
+      "low_social_value": 1.0,
+      "rival_social_value": 2.0,
+      "review_cost_A": 1,
+      "review_cost_B": 2,
+      "locked_free_budget": 1,
+      "prompt_free_budget": 3,
+      "review_slots": 1
+    },
+    "locked_private_profit_if_invest": 0.10000000000000003,
+    "prompt_private_profit_if_invest": -0.09999999999999998,
+    "locked_equilibrium_investment": true,
+    "prompt_equilibrium_investment": false,
+    "locked_service": 3.5,
+    "prompt_service": 2.0,
+    "locked_service_minus_private_cost": 3.2,
+    "prompt_service_minus_private_cost": 2.0,
+    "full_commitment_prompt_can_emulate_locked": true,
+    "second_review_slot_removes_crowding_out": true
+  },
+  "review_guarantees": {
+    "weights": [
+      4.0,
+      3.6,
+      3.2
+    ],
+    "private_return": 1.0,
+    "private_cost": 0.59,
+    "common_loss_probability": 0.5,
+    "review_slots": 1,
+    "promised_lottery": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "all_pure_equilibria": {
+      "False": [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "True": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "discretionary_service": 4.0,
+    "committed_service": 7.28,
+    "discretionary_net_service_minus_private_cost": 3.41,
+    "committed_net_service_minus_private_cost": 5.51,
+    "minimum_investment_gain_under_guarantee_over_all_opponent_profiles": 0.010000000000000009
+  },
+  "symmetric_27": {
+    "status": "constructed symmetric 27-project case, no empirical calibration",
+    "n": 27,
+    "q": 0.22,
+    "private_cost": 0.9,
+    "private_return": 1.0,
+    "capacity_fee_per_slot": 0.1,
+    "optimal_K_independent": 4,
+    "optimal_K_common": 15,
+    "rows": [
+      {
+        "K": 0,
+        "independent_recoveries": 0.0,
+        "common_recoveries": 0.0,
+        "minimum_grant_independent": 3.2399999999999998,
+        "minimum_grant_common": 3.2399999999999998,
+        "total_public_cost_independent": 3.2399999999999998,
+        "total_public_cost_common": 3.2399999999999998
+      },
+      {
+        "K": 1,
+        "independent_recoveries": 0.99877945366031,
+        "common_recoveries": 0.22,
+        "minimum_grant_independent": 2.2412205463396897,
+        "minimum_grant_common": 3.0199999999999996,
+        "total_public_cost_independent": 2.34122054633969,
+        "total_public_cost_common": 3.1199999999999997
+      },
+      {
+        "K": 2,
+        "independent_recoveries": 1.9882639775029747,
+        "common_recoveries": 0.44,
+        "minimum_grant_independent": 1.251736022497025,
+        "minimum_grant_common": 2.8,
+        "total_public_cost_independent": 1.451736022497025,
+        "total_public_cost_common": 3.0
+      },
+      {
+        "K": 3,
+        "independent_recoveries": 2.943667092014274,
+        "common_recoveries": 0.66,
+        "minimum_grant_independent": 0.29633290798572576,
+        "minimum_grant_common": 2.5799999999999996,
+        "total_public_cost_independent": 0.5963329079857258,
+        "total_public_cost_common": 2.88
+      },
+      {
+        "K": 4,
+        "independent_recoveries": 3.8189643298920215,
+        "common_recoveries": 0.88,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 2.36,
+        "total_public_cost_independent": 0.4,
+        "total_public_cost_common": 2.76
+      },
+      {
+        "K": 5,
+        "independent_recoveries": 4.558697776543758,
+        "common_recoveries": 1.1,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 2.1399999999999997,
+        "total_public_cost_independent": 0.5,
+        "total_public_cost_common": 2.6399999999999997
+      },
+      {
+        "K": 6,
+        "independent_recoveries": 5.122545894066363,
+        "common_recoveries": 1.32,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 1.9199999999999997,
+        "total_public_cost_independent": 0.6000000000000001,
+        "total_public_cost_common": 2.5199999999999996
+      },
+      {
+        "K": 7,
+        "independent_recoveries": 5.504495508814396,
+        "common_recoveries": 1.54,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 1.6999999999999997,
+        "total_public_cost_independent": 0.7000000000000001,
+        "total_public_cost_common": 2.4
+      },
+      {
+        "K": 8,
+        "independent_recoveries": 5.732531005830099,
+        "common_recoveries": 1.76,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 1.4799999999999998,
+        "total_public_cost_independent": 0.8,
+        "total_public_cost_common": 2.28
+      },
+      {
+        "K": 9,
+        "independent_recoveries": 5.852037317265312,
+        "common_recoveries": 1.98,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 1.2599999999999998,
+        "total_public_cost_independent": 0.9,
+        "total_public_cost_common": 2.1599999999999997
+      },
+      {
+        "K": 10,
+        "independent_recoveries": 5.906920837286501,
+        "common_recoveries": 2.2,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 1.0399999999999996,
+        "total_public_cost_independent": 1.0,
+        "total_public_cost_common": 2.0399999999999996
+      },
+      {
+        "K": 11,
+        "independent_recoveries": 5.928995863205187,
+        "common_recoveries": 2.42,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 0.8199999999999998,
+        "total_public_cost_independent": 1.1,
+        "total_public_cost_common": 1.92
+      },
+      {
+        "K": 12,
+        "independent_recoveries": 5.936769750668934,
+        "common_recoveries": 2.64,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 0.5999999999999996,
+        "total_public_cost_independent": 1.2000000000000002,
+        "total_public_cost_common": 1.7999999999999998
+      },
+      {
+        "K": 13,
+        "independent_recoveries": 5.9391654322180045,
+        "common_recoveries": 2.86,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 0.3799999999999999,
+        "total_public_cost_independent": 1.3,
+        "total_public_cost_common": 1.68
+      },
+      {
+        "K": 14,
+        "independent_recoveries": 5.939810810067032,
+        "common_recoveries": 3.08,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 0.1599999999999997,
+        "total_public_cost_independent": 1.4000000000000001,
+        "total_public_cost_common": 1.5599999999999998
+      },
+      {
+        "K": 15,
+        "independent_recoveries": 5.939962512513483,
+        "common_recoveries": 3.3,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 0,
+        "total_public_cost_independent": 1.5,
+        "total_public_cost_common": 1.5
+      },
+      {
+        "K": 16,
+        "independent_recoveries": 5.939993538750415,
+        "common_recoveries": 3.52,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 0,
+        "total_public_cost_independent": 1.6,
+        "total_public_cost_common": 1.6
+      },
+      {
+        "K": 17,
+        "independent_recoveries": 5.939999037327642,
+        "common_recoveries": 3.74,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 0,
+        "total_public_cost_independent": 1.7000000000000002,
+        "total_public_cost_common": 1.7000000000000002
+      },
+      {
+        "K": 18,
+        "independent_recoveries": 5.939999877010713,
+        "common_recoveries": 3.96,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 0,
+        "total_public_cost_independent": 1.8,
+        "total_public_cost_common": 1.8
+      },
+      {
+        "K": 19,
+        "independent_recoveries": 5.939999986667636,
+        "common_recoveries": 4.18,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 0,
+        "total_public_cost_independent": 1.9000000000000001,
+        "total_public_cost_common": 1.9000000000000001
+      },
+      {
+        "K": 20,
+        "independent_recoveries": 5.9399999987907,
+        "common_recoveries": 4.4,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 0,
+        "total_public_cost_independent": 2.0,
+        "total_public_cost_common": 2.0
+      },
+      {
+        "K": 21,
+        "independent_recoveries": 5.939999999909945,
+        "common_recoveries": 4.62,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 0,
+        "total_public_cost_independent": 2.1,
+        "total_public_cost_common": 2.1
+      },
+      {
+        "K": 22,
+        "independent_recoveries": 5.939999999994642,
+        "common_recoveries": 4.84,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 0,
+        "total_public_cost_independent": 2.2,
+        "total_public_cost_common": 2.2
+      },
+      {
+        "K": 23,
+        "independent_recoveries": 5.939999999999759,
+        "common_recoveries": 5.06,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 0,
+        "total_public_cost_independent": 2.3000000000000003,
+        "total_public_cost_common": 2.3000000000000003
+      },
+      {
+        "K": 24,
+        "independent_recoveries": 5.939999999999997,
+        "common_recoveries": 5.28,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 0,
+        "total_public_cost_independent": 2.4000000000000004,
+        "total_public_cost_common": 2.4000000000000004
+      },
+      {
+        "K": 25,
+        "independent_recoveries": 5.940000000000005,
+        "common_recoveries": 5.5,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 0,
+        "total_public_cost_independent": 2.5,
+        "total_public_cost_common": 2.5
+      },
+      {
+        "K": 26,
+        "independent_recoveries": 5.940000000000005,
+        "common_recoveries": 5.72,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 0,
+        "total_public_cost_independent": 2.6,
+        "total_public_cost_common": 2.6
+      },
+      {
+        "K": 27,
+        "independent_recoveries": 5.940000000000005,
+        "common_recoveries": 5.94,
+        "minimum_grant_independent": 0,
+        "minimum_grant_common": 0,
+        "total_public_cost_independent": 2.7,
+        "total_public_cost_common": 2.7
+      }
+    ]
+  }
+}

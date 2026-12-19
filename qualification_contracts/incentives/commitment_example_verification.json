@@ -1,0 +1,193 @@
+{
+  "scope": "constructed exact two-project example; fixed grant envelope after prepaid capacity",
+  "parameters": {
+    "q": "1/2",
+    "I": [
+      "1",
+      "3"
+    ],
+    "R": [
+      "1",
+      "3"
+    ],
+    "w": [
+      "2",
+      "1"
+    ],
+    "K": 1,
+    "review_success": [
+      "1",
+      "1"
+    ],
+    "grant_budget": "1"
+  },
+  "discretionary_entry_relaxation_LP": {
+    "maximum_public_service": 2.0,
+    "one_optimal_joint_entry_distribution": [
+      0.0,
+      1.0,
+      -0.0,
+      -0.0
+    ]
+  },
+  "strict_commitment_examples": [
+    {
+      "epsilon": "0",
+      "priority_probability_1": "1/2",
+      "grants": [
+        "1/4",
+        "3/4"
+      ],
+      "qualified_probabilities": [
+        "3/4",
+        "3/4"
+      ],
+      "private_surpluses": [
+        "0",
+        "0"
+      ],
+      "public_service": "9/4"
+    },
+    {
+      "epsilon": "1/100",
+      "priority_probability_1": "12/25",
+      "grants": [
+        "27/100",
+        "73/100"
+      ],
+      "qualified_probabilities": [
+        "37/50",
+        "19/25"
+      ],
+      "private_surpluses": [
+        "1/100",
+        "1/100"
+      ],
+      "public_service": "56/25"
+    },
+    {
+      "epsilon": "1/20",
+      "priority_probability_1": "2/5",
+      "grants": [
+        "7/20",
+        "13/20"
+      ],
+      "qualified_probabilities": [
+        "7/10",
+        "4/5"
+      ],
+      "private_surpluses": [
+        "1/20",
+        "1/20"
+      ],
+      "public_service": "11/5"
+    },
+    {
+      "epsilon": "1/10",
+      "priority_probability_1": "3/10",
+      "grants": [
+        "9/20",
+        "11/20"
+      ],
+      "qualified_probabilities": [
+        "13/20",
+        "17/20"
+      ],
+      "private_surpluses": [
+        "1/10",
+        "1/10"
+      ],
+      "public_service": "43/20"
+    },
+    {
+      "epsilon": "1/5",
+      "priority_probability_1": "1/10",
+      "grants": [
+        "13/20",
+        "7/20"
+      ],
+      "qualified_probabilities": [
+        "11/20",
+        "19/20"
+      ],
+      "private_surpluses": [
+        "1/5",
+        "1/5"
+      ],
+      "public_service": "41/20"
+    },
+    {
+      "epsilon": "249/1000",
+      "priority_probability_1": "1/500",
+      "grants": [
+        "187/250",
+        "63/250"
+      ],
+      "qualified_probabilities": [
+        "501/1000",
+        "999/1000"
+      ],
+      "private_surpluses": [
+        "249/1000",
+        "249/1000"
+      ],
+      "public_service": "2001/1000"
+    }
+  ],
+  "partial_enforcement_checks": [
+    {
+      "rho": "0",
+      "minimum_grant": "3/2"
+    },
+    {
+      "rho": "1/10",
+      "minimum_grant": "7/5"
+    },
+    {
+      "rho": "1/5",
+      "minimum_grant": "13/10"
+    },
+    {
+      "rho": "3/10",
+      "minimum_grant": "6/5"
+    },
+    {
+      "rho": "2/5",
+      "minimum_grant": "11/10"
+    },
+    {
+      "rho": "1/2",
+      "minimum_grant": "1"
+    },
+    {
+      "rho": "3/5",
+      "minimum_grant": "9/10"
+    },
+    {
+      "rho": "7/10",
+      "minimum_grant": "4/5"
+    },
+    {
+      "rho": "4/5",
+      "minimum_grant": "7/10"
+    },
+    {
+      "rho": "9/10",
+      "minimum_grant": "3/5"
+    },
+    {
+      "rho": "1",
+      "minimum_grant": "1/2"
+    }
+  ],
+  "strict_enforcement_example": {
+    "epsilon": "1/20",
+    "rho": "3/5",
+    "grants": [
+      "7/20",
+      "13/20"
+    ],
+    "public_service": "11/5"
+  },
+  "verification": "Fraction arithmetic for formulas and participation; independent small LP for discretionary upper bound"
+}

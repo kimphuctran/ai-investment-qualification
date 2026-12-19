@@ -1,0 +1,508 @@
+{
+  "checks": 21,
+  "passed": true,
+  "scope": "Analytic two-project frontier and zero-finance boundary; no LP oracle needed.",
+  "cases": [
+    {
+      "kind": "closed_form_feasible",
+      "monetary_scale": 1e-06,
+      "target": 5e-07,
+      "expected_service": 2.0,
+      "result": {
+        "feasible": true,
+        "social_recovery": 2.0,
+        "private_recovery": 1e-06,
+        "feasibility_tolerance": 1e-10,
+        "finance_shortfall": 0.0,
+        "expected_reviews": [
+          1.0,
+          0.0
+        ],
+        "mixture": [
+          {
+            "probability": 1.0,
+            "priority": [
+              0,
+              1
+            ]
+          }
+        ],
+        "policies": 2
+      }
+    },
+    {
+      "kind": "closed_form_feasible",
+      "monetary_scale": 1e-06,
+      "target": 1e-06,
+      "expected_service": 2.0,
+      "result": {
+        "feasible": true,
+        "social_recovery": 2.0,
+        "private_recovery": 1e-06,
+        "feasibility_tolerance": 1e-10,
+        "finance_shortfall": 0.0,
+        "expected_reviews": [
+          1.0,
+          0.0
+        ],
+        "mixture": [
+          {
+            "probability": 1.0,
+            "priority": [
+              0,
+              1
+            ]
+          }
+        ],
+        "policies": 2
+      }
+    },
+    {
+      "kind": "closed_form_feasible",
+      "monetary_scale": 1e-06,
+      "target": 1.5e-06,
+      "expected_service": 1.5,
+      "result": {
+        "feasible": true,
+        "social_recovery": 1.5,
+        "private_recovery": 1.5e-06,
+        "feasibility_tolerance": 1e-10,
+        "finance_shortfall": 0.0,
+        "expected_reviews": [
+          0.4999999999999999,
+          0.5000000000000001
+        ],
+        "mixture": [
+          {
+            "probability": 0.4999999999999999,
+            "priority": [
+              0,
+              1
+            ]
+          },
+          {
+            "probability": 0.5000000000000001,
+            "priority": [
+              1,
+              0
+            ]
+          }
+        ],
+        "policies": 2
+      }
+    },
+    {
+      "kind": "closed_form_feasible",
+      "monetary_scale": 1e-06,
+      "target": 2e-06,
+      "expected_service": 1.0,
+      "result": {
+        "feasible": true,
+        "social_recovery": 1.0,
+        "private_recovery": 2e-06,
+        "feasibility_tolerance": 1e-10,
+        "finance_shortfall": 0.0,
+        "expected_reviews": [
+          0.0,
+          1.0
+        ],
+        "mixture": [
+          {
+            "probability": 1.0,
+            "priority": [
+              1,
+              0
+            ]
+          }
+        ],
+        "policies": 2
+      }
+    },
+    {
+      "kind": "closed_form_infeasible",
+      "monetary_scale": 1e-06,
+      "target": 2.01e-06,
+      "result": {
+        "feasible": false,
+        "policies": 2,
+        "feasibility_tolerance": 1e-10,
+        "maximum_private_recovery": 2e-06
+      }
+    },
+    {
+      "kind": "roundoff_endpoint",
+      "monetary_scale": 1e-06,
+      "target": 2.0000000000000003e-06,
+      "result": {
+        "feasible": true,
+        "social_recovery": 1.0,
+        "private_recovery": 2e-06,
+        "feasibility_tolerance": 1e-10,
+        "finance_shortfall": 4.235164736271502e-22,
+        "expected_reviews": [
+          0.0,
+          1.0
+        ],
+        "mixture": [
+          {
+            "probability": 1.0,
+            "priority": [
+              1,
+              0
+            ]
+          }
+        ],
+        "policies": 2
+      }
+    },
+    {
+      "kind": "closed_form_feasible",
+      "monetary_scale": 1.0,
+      "target": 0.5,
+      "expected_service": 2.0,
+      "result": {
+        "feasible": true,
+        "social_recovery": 2.0,
+        "private_recovery": 1.0,
+        "feasibility_tolerance": 2e-10,
+        "finance_shortfall": 0.0,
+        "expected_reviews": [
+          1.0,
+          0.0
+        ],
+        "mixture": [
+          {
+            "probability": 1.0,
+            "priority": [
+              0,
+              1
+            ]
+          }
+        ],
+        "policies": 2
+      }
+    },
+    {
+      "kind": "closed_form_feasible",
+      "monetary_scale": 1.0,
+      "target": 1.0,
+      "expected_service": 2.0,
+      "result": {
+        "feasible": true,
+        "social_recovery": 2.0,
+        "private_recovery": 1.0,
+        "feasibility_tolerance": 2e-10,
+        "finance_shortfall": 0.0,
+        "expected_reviews": [
+          1.0,
+          0.0
+        ],
+        "mixture": [
+          {
+            "probability": 1.0,
+            "priority": [
+              0,
+              1
+            ]
+          }
+        ],
+        "policies": 2
+      }
+    },
+    {
+      "kind": "closed_form_feasible",
+      "monetary_scale": 1.0,
+      "target": 1.5,
+      "expected_service": 1.5,
+      "result": {
+        "feasible": true,
+        "social_recovery": 1.5,
+        "private_recovery": 1.5,
+        "feasibility_tolerance": 2e-10,
+        "finance_shortfall": 0.0,
+        "expected_reviews": [
+          0.5,
+          0.5
+        ],
+        "mixture": [
+          {
+            "probability": 0.5,
+            "priority": [
+              0,
+              1
+            ]
+          },
+          {
+            "probability": 0.5,
+            "priority": [
+              1,
+              0
+            ]
+          }
+        ],
+        "policies": 2
+      }
+    },
+    {
+      "kind": "closed_form_feasible",
+      "monetary_scale": 1.0,
+      "target": 2.0,
+      "expected_service": 1.0,
+      "result": {
+        "feasible": true,
+        "social_recovery": 1.0,
+        "private_recovery": 2.0,
+        "feasibility_tolerance": 2e-10,
+        "finance_shortfall": 0.0,
+        "expected_reviews": [
+          0.0,
+          1.0
+        ],
+        "mixture": [
+          {
+            "probability": 1.0,
+            "priority": [
+              1,
+              0
+            ]
+          }
+        ],
+        "policies": 2
+      }
+    },
+    {
+      "kind": "closed_form_infeasible",
+      "monetary_scale": 1.0,
+      "target": 2.01,
+      "result": {
+        "feasible": false,
+        "policies": 2,
+        "feasibility_tolerance": 2.0099999999999998e-10,
+        "maximum_private_recovery": 2.0
+      }
+    },
+    {
+      "kind": "roundoff_endpoint",
+      "monetary_scale": 1.0,
+      "target": 2.0000000000000004,
+      "result": {
+        "feasible": true,
+        "social_recovery": 1.0,
+        "private_recovery": 2.0,
+        "feasibility_tolerance": 2.0000000000000006e-10,
+        "finance_shortfall": 4.440892098500626e-16,
+        "expected_reviews": [
+          0.0,
+          1.0
+        ],
+        "mixture": [
+          {
+            "probability": 1.0,
+            "priority": [
+              1,
+              0
+            ]
+          }
+        ],
+        "policies": 2
+      }
+    },
+    {
+      "kind": "closed_form_feasible",
+      "monetary_scale": 1000000.0,
+      "target": 500000.0,
+      "expected_service": 2.0,
+      "result": {
+        "feasible": true,
+        "social_recovery": 2.0,
+        "private_recovery": 1000000.0,
+        "feasibility_tolerance": 0.0002,
+        "finance_shortfall": 0.0,
+        "expected_reviews": [
+          1.0,
+          0.0
+        ],
+        "mixture": [
+          {
+            "probability": 1.0,
+            "priority": [
+              0,
+              1
+            ]
+          }
+        ],
+        "policies": 2
+      }
+    },
+    {
+      "kind": "closed_form_feasible",
+      "monetary_scale": 1000000.0,
+      "target": 1000000.0,
+      "expected_service": 2.0,
+      "result": {
+        "feasible": true,
+        "social_recovery": 2.0,
+        "private_recovery": 1000000.0,
+        "feasibility_tolerance": 0.0002,
+        "finance_shortfall": 0.0,
+        "expected_reviews": [
+          1.0,
+          0.0
+        ],
+        "mixture": [
+          {
+            "probability": 1.0,
+            "priority": [
+              0,
+              1
+            ]
+          }
+        ],
+        "policies": 2
+      }
+    },
+    {
+      "kind": "closed_form_feasible",
+      "monetary_scale": 1000000.0,
+      "target": 1500000.0,
+      "expected_service": 1.5,
+      "result": {
+        "feasible": true,
+        "social_recovery": 1.5,
+        "private_recovery": 1500000.0,
+        "feasibility_tolerance": 0.0002,
+        "finance_shortfall": 0.0,
+        "expected_reviews": [
+          0.5,
+          0.5
+        ],
+        "mixture": [
+          {
+            "probability": 0.5,
+            "priority": [
+              0,
+              1
+            ]
+          },
+          {
+            "probability": 0.5,
+            "priority": [
+              1,
+              0
+            ]
+          }
+        ],
+        "policies": 2
+      }
+    },
+    {
+      "kind": "closed_form_feasible",
+      "monetary_scale": 1000000.0,
+      "target": 2000000.0,
+      "expected_service": 1.0,
+      "result": {
+        "feasible": true,
+        "social_recovery": 1.0,
+        "private_recovery": 2000000.0,
+        "feasibility_tolerance": 0.0002,
+        "finance_shortfall": 0.0,
+        "expected_reviews": [
+          0.0,
+          1.0
+        ],
+        "mixture": [
+          {
+            "probability": 1.0,
+            "priority": [
+              1,
+              0
+            ]
+          }
+        ],
+        "policies": 2
+      }
+    },
+    {
+      "kind": "closed_form_infeasible",
+      "monetary_scale": 1000000.0,
+      "target": 2009999.9999999998,
+      "result": {
+        "feasible": false,
+        "policies": 2,
+        "feasibility_tolerance": 0.00020099999999999998,
+        "maximum_private_recovery": 2000000.0
+      }
+    },
+    {
+      "kind": "roundoff_endpoint",
+      "monetary_scale": 1000000.0,
+      "target": 2000000.0000000002,
+      "result": {
+        "feasible": true,
+        "social_recovery": 1.0,
+        "private_recovery": 2000000.0,
+        "feasibility_tolerance": 0.00020000000000000004,
+        "finance_shortfall": 2.3283064365386963e-10,
+        "expected_reviews": [
+          0.0,
+          1.0
+        ],
+        "mixture": [
+          {
+            "probability": 1.0,
+            "priority": [
+              1,
+              0
+            ]
+          }
+        ],
+        "policies": 2
+      }
+    },
+    {
+      "kind": "former_empty_candidate_failure",
+      "target": 2.0000000005,
+      "result": {
+        "feasible": false,
+        "policies": 2,
+        "feasibility_tolerance": 2.0000000005e-10,
+        "maximum_private_recovery": 2.0
+      }
+    },
+    {
+      "kind": "zero_financing",
+      "target": 0.0,
+      "result": {
+        "feasible": true,
+        "social_recovery": 2.0,
+        "private_recovery": 0.0,
+        "feasibility_tolerance": 1e-10,
+        "finance_shortfall": 0.0,
+        "expected_reviews": [
+          1.0,
+          0.0
+        ],
+        "mixture": [
+          {
+            "probability": 1.0,
+            "priority": [
+              0,
+              1
+            ]
+          }
+        ],
+        "policies": 1
+      }
+    },
+    {
+      "kind": "zero_financing",
+      "target": 1e-08,
+      "result": {
+        "feasible": false,
+        "policies": 1,
+        "feasibility_tolerance": 1e-10,
+        "maximum_private_recovery": 0.0
+      }
+    }
+  ]
+}

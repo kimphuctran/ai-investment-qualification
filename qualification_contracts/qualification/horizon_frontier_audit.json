@@ -1,0 +1,15 @@
+{
+  "scope": "Fixed projects; one initial shock; finite recovery horizon; unit reviews; known shock law",
+  "scalar_priority": {
+    "feasible_state_schedules_enumerated": 38076,
+    "max_scalar_value_error": 1.4210854715202004e-14
+  },
+  "contract_frontier": {
+    "models": 12,
+    "feasible_LP_comparisons": 60,
+    "full_permutations_per_model": 720,
+    "max_frontier_value_error": 8.526512829121202e-13,
+    "maximum_active_orders": 2,
+    "max_weak_participation_residual": 2.220446049250313e-16
+  }
+}
