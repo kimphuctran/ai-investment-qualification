@@ -5,7 +5,6 @@ Replication materials for *Public AI investment under revocable qualification: C
 Author: Kim Phuc Tran  
 Affiliation: Univ. Lille, ENSAIT, ULR 2461, GEMTEX, F-59000 Lille, France  
 Correspondence: kim-phuc.tran@ensait.fr  
-Journal: Economics of Governance  
 Software version: 2.0.0 (19 December 2026)
 
 ## Contents and interpretation
@@ -45,7 +44,7 @@ python verify_results.py
 The commands reproduce 84 fixed-portfolio contracts, 15 portfolio/capacity
 problems and three nine-period recovery contracts. All 64 qualification-factor
 states are enumerated. The recovery paths use exact state summation. The first
-and third commands also generate the publication figures in
+and third commands also generate the study figures in
 `contract_study/results/`.
 
 `verify_results.py` checks the reported case counts, numerical residuals and
@@ -95,8 +94,9 @@ The original exposure release is fixed at commit
 `bc81e9e299d3527a59189cfe6c1b31d21b621044` in
 <https://github.com/kimphuctran/ai-investment-qualification>.
 The current contract code is in the `qualification_contracts` directory of the
-same repository. The manuscript identifies the exact revision used for this
-study. `CITATION.cff` contains the software citation metadata.
+same repository. The verified numerical release is fixed at commit
+`42f700041305bd524870d06131e3e1e480e416ff`. `CITATION.cff` contains the software
+citation metadata.
 
 The one-round model assumes observed costs and returns, risk-neutral voluntary
 participation, exogenous qualification events, one grant envelope and prepaid

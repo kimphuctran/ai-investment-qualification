@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "source_checksums": 6,
+  "byte_identical_csv_downloads": 3,
+  "frontier_cases": 84,
+  "country_observations": 27,
+  "recovery_points": 27,
+  "exact_commitment_examples": 6,
+  "json_and_javascript_identical": true,
+  "financial_and_participation_identities": "passed"
+}

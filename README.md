@@ -1,31 +1,54 @@
-# Public AI investment under revocable qualification
+# AI investment and commitment
 
-## Commitment, co-financing and review capacity
+Interactive research companion and reproducibility code by **Kim Phuc Tran**.
 
-**Author:** Kim Phuc Tran  
-**ORCID:** [0000-0002-6005-1497](https://orcid.org/0000-0002-6005-1497)  
-**Software version:** 2.0.0, 19 December 2026
+The study examines how public grants, private co-financing, enforceable review
+access and scarce institutional capacity jointly determine investment and
+qualified service. The interface makes the model's financing trade-offs and
+information requirements available for exploration.
 
-This repository contains the replication materials for a study of public
-investment, private participation and the allocation of scarce qualification
-reviews. The analysis characterizes how enforceable review entitlements affect
-the public grant needed to finance investment and the resulting qualified
-service. It also examines portfolio selection, partial enforcement, recovery
-over time and the information needed to choose review capacity.
+![Investment frontier explorer](docs/assets/preview.jpg)
 
-The current distribution uses exact finite-state calculations, linear
-programming and mixed-integer programming. The qualification-contract study
-is the maintained version of the repository.
+**Interactive explorer:** <https://kimphuctran.github.io/ai-investment-qualification/>
 
-## Replication materials
+The web companion is served from `docs/`. It can also be opened locally as
+`docs/index.html`; its data, charts and controls run in the browser without a
+server or an external chart service.
 
-The complete executable distribution is in
-[`qualification_contracts/`](qualification_contracts/). Its
-[README](qualification_contracts/README.md) describes the model, file layout
-and independent checks. It includes the retained observations, experimental
-inputs, generated tables, figures and numerical verification results.
+## Interactive companion
 
-Run the principal calculations from that directory:
+- **Investment frontier:** compare saved calculations for three private-return
+  patterns, four review capacities and seven funding positions.
+- **The value of commitment:** vary participation surplus in an exact
+  two-project example and see the resulting grant allocation and qualified service.
+- **Recovery over time:** compare nine-period recovery paths for three
+  contracts, each with its own total funding envelope.
+- **EU27 exposure:** explore the retained Eurostat adoption observations and
+  their normalized service weights, with France, Germany and Belgium highlighted.
+
+The controls select the recorded numerical cases. The commitment illustration
+evaluates its stated analytical formula. CSV downloads contain the retained
+source tables, and the interface identifies the units and assumptions used.
+
+## Repository contents
+
+| Location | Contents |
+| --- | --- |
+| `demo_tools/` | Standard-library browser-data adapter and verification |
+| `docs/` | Static browser interface, charts, controls and downloadable data |
+| `qualification_contracts/` | Complete replication code, frozen inputs and numerical outputs |
+| `qualification_contracts/contract_study/` | Financing frontiers, portfolio selection and recovery calculations |
+| `qualification_contracts/source_data/` | Retained observations, normalized weights and source provenance |
+| `qualification_contracts/incentives/` | Contract calculations and independent incentive checks |
+| `qualification_contracts/qualification/` | Review-capacity, recovery and dependence checks |
+| `CITATION.cff` | Software citation metadata |
+
+## Reproduce the results
+
+The retained software version is **2.0.0**. Its fixed code revision is
+[`42f700041305bd524870d06131e3e1e480e416ff`](https://github.com/kimphuctran/ai-investment-qualification/tree/42f700041305bd524870d06131e3e1e480e416ff/qualification_contracts).
+
+From the repository root:
 
 ```bash
 cd qualification_contracts
@@ -36,35 +59,42 @@ python contract_study/recovery_paths.py
 python verify_results.py
 ```
 
-The scripts resolve paths within the supplied distribution. The frozen inputs
-permit offline reproduction after installing the dependencies. Additional
-verification scripts are listed in the replication README.
+The [replication README](qualification_contracts/README.md) provides the complete
+file map and independent verification commands. The frozen inputs permit offline
+reproduction after dependency installation. Exact finite-state calculations use
+linear programming and mixed-integer programming. Platform-dependent floating-point
+residuals and execution times are recorded separately from scientific outcomes.
+
+To check the retained files before rerunning the calculations:
+
+```bash
+cd qualification_contracts
+sha256sum --check SHA256SUMS.txt
+```
 
 ## Data and interpretation
 
-The observed inputs are the retained 2024 Eurostat AI-adoption proportions for
-small enterprises in the 27 EU Member States. They define normalized public
-service weights. Investment costs, private returns, qualification processes
-and review costs are specified model inputs. The numerical results describe
-the stated contracts and environments; they do not estimate causal effects
-of national investment programmes.
+The observed inputs are the retained **2024 Eurostat AI-adoption proportions for
+enterprises employing 10–49 persons** in the 27 EU Member States. They define
+normalized exposure weights for an equal-cohort public-service objective.
+Investment costs, private returns, qualification-loss processes, review success
+and capacity costs are specified model inputs.
 
-[`source_data/PROVENANCE.md`](qualification_contracts/source_data/PROVENANCE.md)
-documents the observation source and its frozen archive.
-[`SHA256SUMS.txt`](qualification_contracts/SHA256SUMS.txt) verifies the
-replication files. Re-running experiments can alter output timestamps and
-execution times without changing the scientific results.
+Financial amounts are model units. Recovery periods are model periods. The
+calculations describe the specified contracts and environments. Country names
+identify the source of the exposure observations, rather than calibrated national
+investment programmes.
 
-## Citation
+[Data provenance](qualification_contracts/source_data/PROVENANCE.md) identifies
+the retained observation archive and the [Eurostat dataset](https://doi.org/10.2908/ISOC_EB_AI).
 
-Use the metadata in [`CITATION.cff`](CITATION.cff) and identify the exact Git
-commit used. The article cites a fixed revision for the qualification-contract
-software and a separate fixed revision for the retained observation source.
+## Citation and source terms
 
-The default branch contains the current study. Superseded models and their
-documentation have been removed from its current file tree. Historical
-commits remain accessible for the source citations and research provenance.
+Use [`CITATION.cff`](CITATION.cff), identifying the exact Git commit used in a
+reproduction. Source observations retain their provider's reuse conditions.
+The bundled Lato fonts are distributed under the SIL Open Font License 1.1;
+their license and conversion provenance are in `docs/assets/fonts/`.
 
-Third-party data and the Springer LaTeX class retain their providers' terms.
-Questions about the study and research code can be directed to
-kim-phuc.tran@ensait.fr.
+**Author:** Kim Phuc Tran  
+**ORCID:** [0000-0002-6005-1497](https://orcid.org/0000-0002-6005-1497)  
+**Contact:** kim-phuc.tran@ensait.fr

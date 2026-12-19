@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102e3c">
+  <meta name="description" content="Explore how commitment, co-financing and review capacity shape public AI investment. An interactive research companion by Kim Phuc Tran.">
+  <title>AI Investment &amp; Governance | Kim Phuc Tran</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data/research-data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the research explorer</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" aria-label="AI Investment and Governance home">
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect x="1" y="1" width="34" height="34" rx="10" fill="#0e766e"/><path d="M9 25V17M18 25V10M27 25V14" stroke="white" stroke-width="3" stroke-linecap="round"/><circle cx="27" cy="9" r="2" fill="#e6b24e"/></svg>
+        <span>AI Investment <span class="brand-soft">&amp; Governance</span></span>
+      </a>
+      <nav class="header-links" aria-label="Research resources">
+        <a href="https://sites.google.com/view/kim-phuc-tran" target="_blank" rel="noopener">Kim Phuc Tran</a>
+        <a class="button button-small button-outline" href="https://github.com/kimphuctran/ai-investment-qualification" target="_blank" rel="noopener">Code &amp; data</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero page-width" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Interactive research companion</p>
+        <h1 id="hero-title">The value of<br><span>commitment.</span></h1>
+        <p class="hero-lead">A promise of future review access changes what private investors are willing to fund. Explore the connection between public grants, co-financing and qualified AI service.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#frontier">Explore investment choices</a>
+          <a class="button button-outline" href="#exposure">Explore the European data</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Investment creates capability; review capacity supports qualified service. Commitment connects these decisions.">
+        <div class="hero-visual-top"><span class="mini-label">The investment decision</span><span class="hero-stamp">Before funding</span></div>
+        <div class="mechanism-card"><span class="mechanism-icon" aria-hidden="true">€</span><div><span class="mechanism-title">Finance the capability</span><p>Public grants + private contributions</p></div></div>
+        <div class="mechanism-connector"><span></span><em>Operating qualification can lapse</em></div>
+        <div class="mechanism-card"><svg class="mechanism-icon" viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="8" width="23" height="26" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 20l4 4 9-10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><span class="mechanism-title">Allocate scarce reviews</span><p>Access determines realised service</p></div></div>
+        <div class="commitment-ribbon"><span class="ribbon-line" aria-hidden="true"></span><p>Commitment links tomorrow's access<br>to today's investment.</p></div>
+      </div>
+    </section>
+
+    <nav class="section-nav" aria-label="Explorer sections">
+      <div class="page-width section-nav-inner">
+        <a class="active" href="#frontier">Investment frontier</a>
+        <a href="#commitment">Commitment experiment</a>
+        <a href="#recovery">Recovery</a>
+        <a href="#exposure">EU27 exposure</a>
+      </div>
+    </nav>
+
+    <section class="research-section page-width" id="frontier" aria-labelledby="frontier-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Investment frontier <span class="badge">Model results</span></p><h2 id="frontier-title">What does a larger public budget buy?</h2><p>Choose a return pattern and review capacity, then move between the evaluated funding choices.</p></div>
+        <a class="text-link" href="data/eu27_contract_frontiers.csv" download>Download frontier data</a>
+      </div>
+      <div class="frontier-layout">
+        <aside class="control-panel" aria-label="Investment controls">
+          <label for="alignment">Private return pattern</label>
+          <div class="select-wrap"><select id="alignment"><option value="opposed">Opposed returns</option><option value="permuted">Permuted returns</option><option value="aligned">Aligned returns</option></select></div>
+          <p class="control-help" id="alignment-explanation">Higher private returns are assigned to projects with lower exposure weights.</p>
+          <label for="capacity">Review slots</label>
+          <div class="select-wrap"><select id="capacity"><option value="1">1 review slot</option><option value="3" selected>3 review slots</option><option value="6">6 review slots</option><option value="9">9 review slots</option></select></div>
+          <p class="control-help">The maximum number of reviews available after qualification loss.</p>
+          <div class="range-heading"><label for="funding">Funding position</label><output id="funding-value" for="funding">0.50</output></div>
+          <input type="range" id="funding" min="0" max="6" value="3" step="1" aria-describedby="funding-help">
+          <div class="range-labels"><span>Minimum grant</span><span>Service priority</span></div>
+          <p class="control-help" id="funding-help">Seven saved positions between the minimum financing grant and the grant needed for public-service priority.</p>
+          <div class="capacity-cost"><span>Prepaid review capacity</span><strong id="capacity-cost">0.450</strong><small>Included in the public budget</small></div>
+        </aside>
+        <div class="plot-panel">
+          <div class="plot-heading"><div><h3>Budget and qualified service</h3><p id="frontier-subtitle">Opposed returns · 27 projects</p></div><span class="plot-count">84 evaluated cases</span></div>
+          <div class="chart" id="frontier-chart" role="img" aria-label="Qualified service as a function of public budget for four review capacities"></div>
+          <div id="frontier-legend" class="legend" aria-label="Review capacity legend"></div>
+          <p class="chart-note">Markers show evaluated contracts. Connecting lines guide the eye. Budget is in model units; service is an exposure-weighted index.</p>
+        </div>
+      </div>
+      <div class="metrics-row" id="frontier-metrics" aria-live="polite" aria-atomic="true">
+        <article class="metric"><span>Total public budget</span><strong id="metric-budget">—</strong><small>Grants + review capacity</small></article>
+        <article class="metric metric-accent"><span>Qualified service</span><strong id="metric-service">—</strong><small>Exposure-weighted index, 0 to 1</small></article>
+        <article class="metric"><span>Capital grants</span><strong id="metric-grants">—</strong><small>Public funding of investment</small></article>
+        <article class="metric"><span>Private contributions</span><strong id="metric-private">—</strong><small>Investment funded by beneficiaries</small></article>
+      </div>
+      <div class="insight-strip"><span class="insight-mark" aria-hidden="true">i</span><p id="frontier-insight">Review entitlements change private financing incentives. The chosen contract balances these incentives against qualified service.</p></div>
+    </section>
+
+    <section class="section-tinted" id="commitment" aria-labelledby="commitment-title">
+      <div class="research-section page-width">
+        <div class="section-heading"><div><p class="eyebrow">Commitment experiment <span class="badge">Constructed example</span></p><h2 id="commitment-title">One grant envelope. Two ways to govern access.</h2><p>A commitment to share the review slot can finance both projects and raise qualified service.</p></div></div>
+        <div class="commitment-layout">
+          <div class="experiment-controls">
+            <h3>A fixed public grant envelope of 1</h3>
+            <p>Both investors require a positive participation surplus. Move the slider to change that surplus while keeping total grants fixed.</p>
+            <div class="range-heading"><label for="surplus">Surplus per project</label><output id="surplus-value" for="surplus">0.05</output></div>
+            <input id="surplus" type="range" min="1" max="24" step="1" value="5" aria-describedby="surplus-help">
+            <div class="range-labels"><span>0.01</span><span>0.24</span></div>
+            <p class="control-help" id="surplus-help">The commitment is enforceable. Each investor strictly prefers participation throughout this range.</p>
+            <details class="assumptions"><summary>Model assumptions</summary><p>Investment costs and operating returns are 1 for Project 1 and 3 for Project 2. Public-service weights are 2 and 1. Both projects lose qualification together with probability ½. One review slot is available and a review succeeds with certainty. The grant envelope excludes the already prepaid review capacity.</p></details>
+          </div>
+          <div class="commitment-results">
+            <div class="comparison-heading"><h3>Expected public service</h3><span class="unit-label">Index units</span></div>
+            <div class="comparison-row"><span>Discretionary priority</span><div class="comparison-track"><div class="comparison-fill discretionary" style="width:80%"></div></div><strong>≤ 2.00</strong></div>
+            <div class="comparison-row"><span>Committed access</span><div class="comparison-track"><div class="comparison-fill committed" id="committed-bar" style="width:88%"></div></div><strong id="committed-service">2.20</strong></div>
+            <p class="comparison-note">The discretionary bound allows the authority to change which projects receive funding.</p>
+            <div class="project-grid" aria-live="polite">
+              <article class="project-card"><div class="project-title"><span class="project-dot project-one"></span><h4>Project 1</h4></div><dl><div><dt>Public grant</dt><dd id="grant-one">0.35</dd></div><div><dt>Private contribution</dt><dd id="private-one">0.65</dd></div><div><dt>Priority when both need review</dt><dd id="priority-one">40%</dd></div><div><dt>Qualification probability</dt><dd id="qualified-one">70%</dd></div></dl></article>
+              <article class="project-card"><div class="project-title"><span class="project-dot project-two"></span><h4>Project 2</h4></div><dl><div><dt>Public grant</dt><dd id="grant-two">0.65</dd></div><div><dt>Private contribution</dt><dd id="private-two">2.35</dd></div><div><dt>Priority when both need review</dt><dd id="priority-two">60%</dd></div><div><dt>Qualification probability</dt><dd id="qualified-two">80%</dd></div></dl></article>
+            </div>
+            <p class="mechanism-explanation">Giving Project 2 some review priority lowers the grant it needs. The resulting financing room supports both investors within the same envelope.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="research-section page-width" id="recovery" aria-labelledby="recovery-title">
+      <div class="section-heading"><div><p class="eyebrow">Recovery <span class="badge">Model results</span></p><h2 id="recovery-title">Restoring qualified service over time.</h2><p>Compare three funding choices following one initial qualification-loss event.</p></div><a class="text-link" href="data/recovery_service_paths.csv" download>Download recovery data</a></div>
+      <div class="recovery-layout">
+        <div class="plot-panel">
+          <div class="plot-heading"><div><h3>Service recovery</h3><p>Three review slots · nine model periods</p></div></div>
+          <div class="chart" id="recovery-chart" role="img" aria-label="Qualified service over nine recovery periods for three grant contracts"></div>
+          <div id="recovery-legend" class="legend"></div>
+          <p class="chart-note">Each curve has its own total budget. There are no additional qualification losses during recovery.</p>
+        </div>
+        <aside class="recovery-side">
+          <label for="recovery-contract">Highlight a contract</label>
+          <div class="select-wrap"><select id="recovery-contract"><option value="0">Minimum grant</option><option value="0.5" selected>Intermediate contract</option><option value="1">Public-service priority</option></select></div>
+          <dl class="recovery-stats" aria-live="polite"><div><dt>Total public budget</dt><dd id="recovery-budget">—</dd></div><div><dt>Service in period 1</dt><dd id="recovery-first">—</dd></div><div><dt>Service in period 9</dt><dd id="recovery-last">—</dd></div></dl>
+          <p class="side-note">Periods represent stages of review and recovery. Their length is not mapped to calendar years.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-tinted" id="exposure" aria-labelledby="exposure-title">
+      <div class="research-section page-width">
+        <div class="section-heading"><div><p class="eyebrow">EU27 exposure <span class="badge badge-observed">Observed data</span></p><h2 id="exposure-title">The European observations behind the weights.</h2><p>Enterprise AI adoption in 2024, for firms with 10–49 employees.</p></div><a class="text-link" href="data/exposure_weights_2024.csv" download>Download country data</a></div>
+        <div class="country-highlights" id="country-highlights"></div>
+        <div class="country-table-panel">
+          <div class="country-toolbar"><div class="search-field"><label class="visually-hidden" for="country-search">Search countries</label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M15 15l5 5" stroke="currentColor" stroke-width="1.7"/></svg><input id="country-search" type="search" placeholder="Find a country" autocomplete="off"></div><div class="select-wrap"><label class="visually-hidden" for="country-sort">Sort countries</label><select id="country-sort"><option value="adoption">AI adoption: high to low</option><option value="name">Country name</option></select></div><div class="segmented" aria-label="Country selection"><button type="button" class="selected" id="all-countries" aria-pressed="true">All EU27</button><button type="button" id="focus-countries" aria-pressed="false">France · Germany · Belgium</button></div></div>
+          <p class="table-meta" id="country-count" aria-live="polite">27 countries</p>
+          <div class="country-scroll"><table class="country-table"><thead><tr><th scope="col">Country</th><th scope="col">Enterprises using AI</th><th scope="col">Normalized service weight</th></tr></thead><tbody id="country-rows"></tbody></table><p id="country-empty" hidden>No matching countries. Try a country name or its two-letter code.</p></div>
+        </div>
+        <p class="exposure-note">A country's service weight is its adoption percentage divided by the sum of the 27 retained percentages. The weights express the study's exposure priorities; they are not national investment allocations.</p>
+      </div>
+    </section>
+
+    <section class="provenance page-width" aria-labelledby="provenance-title">
+      <div><p class="eyebrow">About the research</p><h2 id="provenance-title">From institutional rules to investment incentives.</h2><p>This companion presents research by Kim Phuc Tran on public AI investment. The model connects private participation, public grants, enforceable review access and limited institutional capacity.</p></div>
+      <div class="provenance-details"><h3>Reading these results</h3><p>Country observations come from Eurostat. Investment costs, private returns, review success and qualification losses are specified model inputs. The plots reproduce the saved calculations, while the two-project experiment evaluates its stated analytical formula.</p><div class="source-links"><a href="https://doi.org/10.2908/ISOC_EB_AI" target="_blank" rel="noopener">Eurostat source</a><a href="https://github.com/kimphuctran/ai-investment-qualification/tree/42f700041305bd524870d06131e3e1e480e416ff/qualification_contracts" target="_blank" rel="noopener">Fixed replication version</a><a href="https://github.com/kimphuctran/ai-investment-qualification/blob/master/qualification_contracts/README.md" target="_blank" rel="noopener">Methods &amp; verification</a></div></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="page-width"><span>Kim Phuc Tran · AI Investment &amp; Governance</span><span>Research, code and data · Version 2.0</span></div></footer>
+  <noscript><div class="noscript">Enable JavaScript to use the interactive controls. The <a href="data/eu27_contract_frontiers.csv">frontier data</a> and <a href="data/exposure_weights_2024.csv">country observations</a> remain available for download.</div></noscript>
+</body>
+</html>

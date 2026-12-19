@@ -1,0 +1,30 @@
+Lato web fonts for the AI investment research companion
+
+Font designer and copyright holder: tyPoland Lukasz Dziedzic.
+Original bundled fonts: Lato version 1.104; Western+Polish opensource.
+Original embedded copyright: Copyright (c) 2010-2011 by tyPoland Lukasz Dziedzic with Reserved Font Name "Lato".
+License: SIL Open Font License 1.1. See OFL.txt in this directory.
+Official license source: https://github.com/google/fonts/blob/main/ofl/lato/OFL.txt
+Official license Git blob SHA: 98383e3d835a5c5aea988a74b569193a30dcbcec
+License retrieved: 19 December 2026.
+
+Conversion: fontTools 4.61.1, Brotli 1.2.1.
+Method: TTFont(source, recalcTimestamp=False); font.flavor="woff2"; font.save(destination).
+No subsetting. Every glyph, Unicode cmap entry and horizontal metric in each original file is retained.
+Glyph order, Unicode cmap, horizontal metrics and weight class were compared after decompression.
+The source fonts contain 275 glyphs each. Coverage is that of the original Western+Polish files;
+unsupported characters use the interface's normal fallback fonts. These are static 400/700 weights.
+
+Files and checksums:
+
+Original: /usr/share/fonts/truetype/artifacts/lato/Lato_400Regular.ttf
+Original SHA-256: e82542aed8293f49fc83c4aaea566b1f6b4fc7a9ab5da11e6fb9bc0973b5324b
+Web file: lato-regular.woff2
+Web SHA-256: 074e8a032f9e0889234cdcf437944ff9dbf48e42dc60b99d7108201fe9435c90
+Weight: 400; glyphs: 275; mapped Unicode characters: 263; bytes: 28388
+
+Original: /usr/share/fonts/truetype/artifacts/lato/Lato_700Bold.ttf
+Original SHA-256: d7f0b7f2570f2f28b504da1181b4d71b1420b10be2c4fd690927f1c8ee3b19c3
+Web file: lato-bold.woff2
+Web SHA-256: 79da686710cc2dcce93cefba2a3552378dcefbd3362f42cd8dbd67ee40e46c1c
+Weight: 700; glyphs: 275; mapped Unicode characters: 263; bytes: 27784

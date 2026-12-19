@@ -1,9 +1,26 @@
+# Python and local environment files
 __pycache__/
 *.py[cod]
 .venv/
 venv/
-.DS_Store
 .ipynb_checkpoints/
+.DS_Store
+
+# Private writing and submission materials
+manuscript/
+submission/
+eog_submission/
+EOG*.pdf
+EOG*.tex
+EOG*.zip
+ESM*.pdf
+ESM*.tex
+ESM*.zip
+*_Cover_Letter.*
+*_Title_Page.*
+*_Submission_Package.zip
+
+# LaTeX and local build intermediates
 *.aux
 *.log
 *.out
@@ -11,3 +28,9 @@ venv/
 *.fdb_latexmk
 *.fls
 *.toc
+
+# Private deployment preparation and audit records
+private_deployment_manifest.json
+deployment_audit.json
+publish_README.md
+publish.gitignore
