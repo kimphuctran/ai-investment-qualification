@@ -155,5 +155,1029 @@
   </main>
   <footer class="footer"><div class="page-width"><span>Kim Phuc Tran · AI Investment &amp; Governance</span><span>Research, code and data · Version 2.0</span></div></footer>
   <noscript><div class="noscript">Enable JavaScript to use the interactive controls. The <a href="data/eu27_contract_frontiers.csv">frontier data</a> and <a href="data/exposure_weights_2024.csv">country observations</a> remain available for download.</div></noscript>
+
+<script>
+/* Embedded language pack. Keep experiment state, references and exported data intact. */
+(() => {
+  'use strict';
+  const entries = {
+  "Explore how commitment, co-financing and review capacity shape public AI investment. An interactive research companion by Kim Phuc Tran.": [
+    "Découvrez comment engagement, cofinancement et capacité de réexamen façonnent l’investissement public en IA. Une étude interactive de Kim Phuc Tran.",
+    "Khám phá cách cam kết, đồng tài trợ và năng lực đánh giá lại định hình đầu tư công vào AI. Công cụ nghiên cứu tương tác của Kim Phuc Tran.",
+    "Ontdek hoe toezeggingen, cofinanciering en toetsingscapaciteit publieke AI-investeringen sturen. Een interactieve studie van Kim Phuc Tran."
+  ],
+  "AI Investment & Governance | Kim Phuc Tran": [
+    "Investissement et gouvernance de l’IA · Kim Phuc Tran",
+    "Đầu tư và quản trị AI · Kim Phuc Tran",
+    "AI-investeringen en bestuur · Kim Phuc Tran"
+  ],
+  "Skip to the research explorer": [
+    "Accéder à l’explorateur",
+    "Đến phần khám phá nghiên cứu",
+    "Naar de onderzoeksverkenner"
+  ],
+  "AI Investment and Governance home": [
+    "Accueil, investissement et gouvernance de l’IA",
+    "Trang chủ đầu tư và quản trị AI",
+    "Startpagina AI-investeringen en bestuur"
+  ],
+  "AI Investment": [
+    "Investissement en IA",
+    "Đầu tư AI",
+    "AI-investeringen"
+  ],
+  "& Governance": [
+    "et gouvernance",
+    "và quản trị",
+    "en bestuur"
+  ],
+  "Research resources": [
+    "Ressources de recherche",
+    "Tài nguyên nghiên cứu",
+    "Onderzoeksbronnen"
+  ],
+  "Code & data": [
+    "Code et données",
+    "Mã nguồn và dữ liệu",
+    "Code en gegevens"
+  ],
+  "Interactive research companion": [
+    "Étude interactive",
+    "Công cụ nghiên cứu tương tác",
+    "Interactieve onderzoeksverkenner"
+  ],
+  "The value of": [
+    "La valeur de",
+    "Giá trị của",
+    "De waarde van"
+  ],
+  "commitment.": [
+    "l’engagement.",
+    "cam kết.",
+    "een toezegging."
+  ],
+  "A promise of future review access changes what private investors are willing to fund. Explore the connection between public grants, co-financing and qualified AI service.": [
+    "Une promesse d’accès au réexamen change ce que les investisseurs privés acceptent de financer. Explorez les liens entre subventions publiques, cofinancement et service d’IA qualifié.",
+    "Cam kết về quyền được đánh giá lại sau này thay đổi những gì nhà đầu tư tư nhân sẵn sàng tài trợ. Khám phá mối liên hệ giữa trợ cấp công, đồng tài trợ và dịch vụ AI đủ điều kiện.",
+    "Een toezegging van toekomstige hertoetsing beïnvloedt wat particuliere investeerders willen financieren. Onderzoek het verband tussen subsidies, cofinanciering en gekwalificeerde AI-dienstverlening."
+  ],
+  "Explore investment choices": [
+    "Explorer les choix d’investissement",
+    "Khám phá lựa chọn đầu tư",
+    "Investeringskeuzes verkennen"
+  ],
+  "Explore the European data": [
+    "Explorer les données européennes",
+    "Khám phá dữ liệu châu Âu",
+    "Europese gegevens bekijken"
+  ],
+  "Investment creates capability; review capacity supports qualified service. Commitment connects these decisions.": [
+    "L’investissement crée la capacité technique. Le réexamen soutient le service qualifié. L’engagement relie ces décisions.",
+    "Đầu tư tạo năng lực. Năng lực đánh giá lại hỗ trợ dịch vụ đủ điều kiện. Cam kết kết nối các quyết định này.",
+    "Investeren bouwt capaciteit op. Hertoetsing ondersteunt gekwalificeerde dienstverlening. De toezegging verbindt deze beslissingen."
+  ],
+  "The investment decision": [
+    "Décision d’investissement",
+    "Quyết định đầu tư",
+    "Investeringsbeslissing"
+  ],
+  "Before funding": [
+    "Avant financement",
+    "Trước tài trợ",
+    "Vóór financiering"
+  ],
+  "Finance the capability": [
+    "Financer la capacité",
+    "Tài trợ năng lực",
+    "Capaciteit financieren"
+  ],
+  "Public grants + private contributions": [
+    "Subventions + apports privés",
+    "Trợ cấp công + đóng góp tư nhân",
+    "Subsidies + private bijdragen"
+  ],
+  "Operating qualification can lapse": [
+    "La qualification peut expirer",
+    "Điều kiện vận hành có thể hết hiệu lực",
+    "Kwalificatie kan vervallen"
+  ],
+  "Allocate scarce reviews": [
+    "Répartir les réexamens limités",
+    "Phân bổ lượt đánh giá lại khan hiếm",
+    "Schaarse toetsingen verdelen"
+  ],
+  "Access determines realised service": [
+    "L’accès détermine le service réalisé",
+    "Quyền tiếp cận quyết định dịch vụ thực tế",
+    "Toegang bepaalt de feitelijke dienstverlening"
+  ],
+  "Commitment links tomorrow's access": [
+    "L’engagement lie l’accès futur",
+    "Cam kết gắn quyền tiếp cận ngày mai",
+    "De toezegging koppelt toekomstige toegang"
+  ],
+  "to today's investment.": [
+    "à l’investissement actuel.",
+    "với đầu tư hôm nay.",
+    "aan de investering van vandaag."
+  ],
+  "Explorer sections": [
+    "Sections de l’explorateur",
+    "Các phần khám phá",
+    "Onderdelen"
+  ],
+  "Investment frontier": [
+    "Frontière d’investissement",
+    "Biên đầu tư",
+    "Investeringsgrens"
+  ],
+  "Commitment experiment": [
+    "Expérience d’engagement",
+    "Thử nghiệm cam kết",
+    "Toezeggingsexperiment"
+  ],
+  "Recovery": [
+    "Rétablissement",
+    "Phục hồi",
+    "Herstel"
+  ],
+  "EU27 exposure": [
+    "Exposition UE-27",
+    "Mức tiếp xúc EU27",
+    "Blootstelling EU27"
+  ],
+  "Model results": [
+    "Résultats du modèle",
+    "Kết quả mô hình",
+    "Modelresultaten"
+  ],
+  "What does a larger public budget buy?": [
+    "Qu’apporte un budget public accru ?",
+    "Tăng ngân sách công mang lại gì?",
+    "Wat levert een groter overheidsbudget op?"
+  ],
+  "Choose a return pattern and review capacity, then move between the evaluated funding choices.": [
+    "Choisissez un profil de rendement et une capacité de réexamen, puis parcourez les financements évalués.",
+    "Chọn dạng lợi suất và năng lực đánh giá lại, rồi xem các phương án tài trợ đã đánh giá.",
+    "Kies een rendementspatroon en toetsingscapaciteit en verken de beoordeelde financieringskeuzes."
+  ],
+  "Download frontier data": [
+    "Télécharger les données de frontière",
+    "Tải dữ liệu biên đầu tư",
+    "Grensgegevens downloaden"
+  ],
+  "Investment controls": [
+    "Paramètres d’investissement",
+    "Tham số đầu tư",
+    "Investeringsinstellingen"
+  ],
+  "Private return pattern": [
+    "Profil des rendements privés",
+    "Dạng lợi suất tư nhân",
+    "Patroon van privaat rendement"
+  ],
+  "Opposed returns": [
+    "Rendements opposés",
+    "Lợi suất ngược chiều",
+    "Tegengestelde rendementen"
+  ],
+  "Permuted returns": [
+    "Rendements permutés",
+    "Lợi suất hoán vị",
+    "Verwisselde rendementen"
+  ],
+  "Aligned returns": [
+    "Rendements alignés",
+    "Lợi suất cùng chiều",
+    "Gelijkgerichte rendementen"
+  ],
+  "Higher private returns are assigned to projects with lower exposure weights.": [
+    "Les rendements privés les plus élevés vont aux projets de plus faible poids d’exposition.",
+    "Dự án có trọng số tiếp xúc thấp hơn được gán lợi suất tư nhân cao hơn.",
+    "Hogere private rendementen gaan naar projecten met lagere blootstellingsgewichten."
+  ],
+  "Review slots": [
+    "Créneaux de réexamen",
+    "Lượt đánh giá lại",
+    "Toetsingsplaatsen"
+  ],
+  "1 review slot": [
+    "1 réexamen",
+    "1 lượt đánh giá lại",
+    "1 hertoetsing"
+  ],
+  "{0} review slots": [
+    "{0} réexamens",
+    "{0} lượt đánh giá lại",
+    "{0} hertoetsingen"
+  ],
+  "The maximum number of reviews available after qualification loss.": [
+    "Nombre maximal de réexamens disponibles après perte de qualification.",
+    "Số lượt đánh giá lại tối đa sau khi mất tư cách đủ điều kiện.",
+    "Maximaal aantal hertoetsingen na kwalificatieverlies."
+  ],
+  "Funding position": [
+    "Niveau de financement",
+    "Mức tài trợ",
+    "Financieringsniveau"
+  ],
+  "Minimum grant": [
+    "Subvention minimale",
+    "Trợ cấp tối thiểu",
+    "Minimale subsidie"
+  ],
+  "Service priority": [
+    "Priorité au service",
+    "Ưu tiên dịch vụ",
+    "Dienstprioriteit"
+  ],
+  "Seven saved positions between the minimum financing grant and the grant needed for public-service priority.": [
+    "Sept niveaux entre la subvention minimale de financement et celle requise pour privilégier le service public.",
+    "Bảy mức đã lưu giữa trợ cấp tối thiểu để tài trợ và trợ cấp cần để ưu tiên dịch vụ công.",
+    "Zeven niveaus tussen de minimale financieringssubsidie en de subsidie voor voorrang aan publieke dienstverlening."
+  ],
+  "Prepaid review capacity": [
+    "Capacité de réexamen prépayée",
+    "Năng lực đánh giá lại trả trước",
+    "Vooraf betaalde toetsingscapaciteit"
+  ],
+  "Included in the public budget": [
+    "Incluse dans le budget public",
+    "Đã tính vào ngân sách công",
+    "In overheidsbudget opgenomen"
+  ],
+  "Budget and qualified service": [
+    "Budget et service qualifié",
+    "Ngân sách và dịch vụ đủ điều kiện",
+    "Budget en gekwalificeerde dienst"
+  ],
+  "{0} · 27 projects": [
+    "{0} · 27 projets",
+    "{0} · 27 dự án",
+    "{0} · 27 projecten"
+  ],
+  "84 evaluated cases": [
+    "84 cas évalués",
+    "84 trường hợp đã đánh giá",
+    "84 beoordeelde gevallen"
+  ],
+  "Qualified service as a function of public budget for four review capacities": [
+    "Service qualifié selon le budget public pour quatre capacités de réexamen",
+    "Dịch vụ đủ điều kiện theo ngân sách công với bốn mức năng lực đánh giá lại",
+    "Gekwalificeerde dienst naar overheidsbudget voor vier toetsingscapaciteiten"
+  ],
+  "Review capacity legend": [
+    "Légende des capacités de réexamen",
+    "Chú giải năng lực đánh giá lại",
+    "Legenda toetsingscapaciteit"
+  ],
+  "Markers show evaluated contracts. Connecting lines guide the eye. Budget is in model units; service is an exposure-weighted index.": [
+    "Les points représentent les contrats évalués. Les lignes guident la lecture. Le budget est en unités du modèle et le service est un indice pondéré par l’exposition.",
+    "Điểm biểu thị hợp đồng đã đánh giá. Đường nối giúp đọc đồ thị. Ngân sách tính theo đơn vị mô hình, dịch vụ là chỉ số có trọng số tiếp xúc.",
+    "Punten tonen beoordeelde contracten. Lijnen helpen bij het aflezen. Het budget staat in modeleenheden en de dienst is een naar blootstelling gewogen index."
+  ],
+  "Total public budget": [
+    "Budget public total",
+    "Tổng ngân sách công",
+    "Totaal overheidsbudget"
+  ],
+  "Grants + review capacity": [
+    "Subventions + capacité de réexamen",
+    "Trợ cấp + năng lực đánh giá lại",
+    "Subsidies + toetsingscapaciteit"
+  ],
+  "Qualified service": [
+    "Service qualifié",
+    "Dịch vụ đủ điều kiện",
+    "Gekwalificeerde dienst"
+  ],
+  "Exposure-weighted index, 0 to 1": [
+    "Indice pondéré par exposition, de 0 à 1",
+    "Chỉ số theo trọng số tiếp xúc, từ 0 đến 1",
+    "Blootstellingsgewogen index, 0 tot 1"
+  ],
+  "Capital grants": [
+    "Subventions d’équipement",
+    "Trợ cấp vốn",
+    "Kapitaalsubsidies"
+  ],
+  "Public funding of investment": [
+    "Financement public de l’investissement",
+    "Tài trợ công cho đầu tư",
+    "Publieke investeringsfinanciering"
+  ],
+  "Private contributions": [
+    "Apports privés",
+    "Đóng góp tư nhân",
+    "Private bijdragen"
+  ],
+  "Investment funded by beneficiaries": [
+    "Investissement financé par les bénéficiaires",
+    "Đầu tư do bên thụ hưởng tài trợ",
+    "Investering door begunstigden"
+  ],
+  "Review entitlements change private financing incentives. The chosen contract balances these incentives against qualified service.": [
+    "Les droits de réexamen modifient les incitations privées. Le contrat les met en balance avec le service qualifié.",
+    "Quyền được đánh giá lại thay đổi động lực tài trợ tư nhân. Hợp đồng cân bằng động lực này với dịch vụ đủ điều kiện.",
+    "Rechten op hertoetsing veranderen private financieringsprikkels. Het contract weegt die af tegen gekwalificeerde dienstverlening."
+  ],
+  "Constructed example": [
+    "Exemple fictif",
+    "Ví dụ giả định",
+    "Fictief voorbeeld"
+  ],
+  "One grant envelope. Two ways to govern access.": [
+    "Une enveloppe, deux règles d’accès.",
+    "Một quỹ trợ cấp, hai cách quản lý quyền tiếp cận.",
+    "Eén subsidiebudget, twee toegangsregels."
+  ],
+  "A commitment to share the review slot can finance both projects and raise qualified service.": [
+    "S’engager à partager le créneau de réexamen peut financer les deux projets et améliorer le service qualifié.",
+    "Cam kết chia sẻ lượt đánh giá lại có thể giúp tài trợ cả hai dự án và tăng dịch vụ đủ điều kiện.",
+    "Een toezegging om de toetsingsplaats te delen kan beide projecten financieren en de gekwalificeerde dienstverlening vergroten."
+  ],
+  "A fixed public grant envelope of 1": [
+    "Enveloppe publique fixe de 1",
+    "Quỹ trợ cấp công cố định bằng 1",
+    "Vast subsidiebudget van 1"
+  ],
+  "Both investors require a positive participation surplus. Move the slider to change that surplus while keeping total grants fixed.": [
+    "Chaque investisseur exige un surplus positif pour participer. Modifiez-le avec le curseur à subventions totales fixes.",
+    "Cả hai nhà đầu tư cần thặng dư tham gia dương. Dùng thanh trượt để đổi thặng dư mà giữ nguyên tổng trợ cấp.",
+    "Beide investeerders eisen een positief deelnameoverschot. Wijzig het met de schuifregelaar bij gelijkblijvende totale subsidies."
+  ],
+  "Surplus per project": [
+    "Surplus par projet",
+    "Thặng dư mỗi dự án",
+    "Overschot per project"
+  ],
+  "The commitment is enforceable. Each investor strictly prefers participation throughout this range.": [
+    "L’engagement est contraignant. Sur toute la plage, chaque investisseur préfère strictement participer.",
+    "Cam kết có tính ràng buộc. Trên toàn dải, mỗi nhà đầu tư đều thấy tham gia có lợi hơn hẳn.",
+    "De toezegging is afdwingbaar. In dit hele bereik geeft elke investeerder strikt de voorkeur aan deelname."
+  ],
+  "Model assumptions": [
+    "Hypothèses du modèle",
+    "Giả định mô hình",
+    "Modelaannames"
+  ],
+  "Investment costs and operating returns are 1 for Project 1 and 3 for Project 2. Public-service weights are 2 and 1. Both projects lose qualification together with probability ½. One review slot is available and a review succeeds with certainty. The grant envelope excludes the already prepaid review capacity.": [
+    "Coût et rendement valent 1 pour le projet 1 et 3 pour le projet 2. Les poids de service public sont 2 et 1. Les deux projets perdent ensemble leur qualification avec probabilité ½. Un seul réexamen est disponible et réussit à coup sûr. L’enveloppe exclut la capacité de réexamen prépayée.",
+    "Chi phí đầu tư và lợi tức vận hành đều bằng 1 cho dự án 1 và 3 cho dự án 2. Trọng số dịch vụ công là 2 và 1. Xác suất cả hai cùng mất tư cách đủ điều kiện là ½. Có một lượt đánh giá lại và chắc chắn thành công. Quỹ trợ cấp không tính phần năng lực đánh giá lại đã trả trước.",
+    "Investeringskosten en bedrijfsopbrengsten zijn 1 voor project 1 en 3 voor project 2. De publieke gewichten zijn 2 en 1. Beide projecten verliezen samen hun kwalificatie met kans ½. Eén hertoetsing is beschikbaar en slaagt zeker. Het subsidiebudget sluit de vooraf betaalde toetsingscapaciteit uit."
+  ],
+  "Expected public service": [
+    "Service public attendu",
+    "Dịch vụ công kỳ vọng",
+    "Verwachte publieke dienst"
+  ],
+  "Index units": [
+    "Unités d’indice",
+    "Đơn vị chỉ số",
+    "Indexeenheden"
+  ],
+  "Discretionary priority": [
+    "Priorité discrétionnaire",
+    "Ưu tiên tùy nghi",
+    "Discretionaire prioriteit"
+  ],
+  "Committed access": [
+    "Accès garanti",
+    "Quyền tiếp cận cam kết",
+    "Toegezegde toegang"
+  ],
+  "The discretionary bound allows the authority to change which projects receive funding.": [
+    "La borne discrétionnaire permet à l’autorité de changer les projets financés.",
+    "Cận tùy nghi cho phép cơ quan quản lý thay đổi dự án nhận tài trợ.",
+    "De discretionaire grens laat de overheid andere projecten financieren."
+  ],
+  "Project 1": [
+    "Projet 1",
+    "Dự án 1",
+    "Project 1"
+  ],
+  "Public grant": [
+    "Subvention publique",
+    "Trợ cấp công",
+    "Overheidssubsidie"
+  ],
+  "Private contribution": [
+    "Apport privé",
+    "Đóng góp tư nhân",
+    "Private bijdrage"
+  ],
+  "Priority when both need review": [
+    "Priorité si les deux nécessitent un réexamen",
+    "Ưu tiên khi cả hai cần đánh giá lại",
+    "Voorrang als beide toetsing vereisen"
+  ],
+  "Qualification probability": [
+    "Probabilité de qualification",
+    "Xác suất đủ điều kiện",
+    "Kwalificatiekans"
+  ],
+  "Project 2": [
+    "Projet 2",
+    "Dự án 2",
+    "Project 2"
+  ],
+  "Giving Project 2 some review priority lowers the grant it needs. The resulting financing room supports both investors within the same envelope.": [
+    "Donner au projet 2 une part de priorité réduit son besoin de subvention. La marge dégagée soutient les deux investisseurs à enveloppe constante.",
+    "Ưu tiên đánh giá lại một phần cho dự án 2 làm giảm trợ cấp cần thiết. Phần kinh phí dư giúp hỗ trợ cả hai nhà đầu tư trong cùng quỹ.",
+    "Enige voorrang voor project 2 verlaagt de benodigde subsidie. De ruimte die vrijkomt steunt beide investeerders binnen hetzelfde budget."
+  ],
+  "Restoring qualified service over time.": [
+    "Rétablir le service qualifié au fil du temps.",
+    "Khôi phục dịch vụ đủ điều kiện theo thời gian.",
+    "Herstel van de gekwalificeerde dienst in de tijd."
+  ],
+  "Compare three funding choices following one initial qualification-loss event.": [
+    "Comparez trois financements après une perte initiale de qualification.",
+    "So sánh ba phương án tài trợ sau một lần mất tư cách đủ điều kiện ban đầu.",
+    "Vergelijk drie financieringskeuzes na één aanvankelijk kwalificatieverlies."
+  ],
+  "Download recovery data": [
+    "Télécharger les données de rétablissement",
+    "Tải dữ liệu phục hồi",
+    "Herstelgegevens downloaden"
+  ],
+  "Service recovery": [
+    "Rétablissement du service",
+    "Khôi phục dịch vụ",
+    "Dienstherstel"
+  ],
+  "Three review slots · nine model periods": [
+    "Trois réexamens · neuf périodes",
+    "Ba lượt đánh giá lại · chín kỳ mô hình",
+    "Drie hertoetsingen · negen modelperioden"
+  ],
+  "Qualified service over nine recovery periods for three grant contracts": [
+    "Service qualifié sur neuf périodes de rétablissement pour trois contrats",
+    "Dịch vụ đủ điều kiện trong chín kỳ phục hồi cho ba hợp đồng trợ cấp",
+    "Gekwalificeerde dienst in negen herstelperioden voor drie subsidiecontracten"
+  ],
+  "Each curve has its own total budget. There are no additional qualification losses during recovery.": [
+    "Chaque courbe a son budget total. Aucune autre perte de qualification ne survient pendant le rétablissement.",
+    "Mỗi đường cong có tổng ngân sách riêng. Không phát sinh mất tư cách đủ điều kiện trong quá trình phục hồi.",
+    "Elke curve heeft een eigen totaalbudget. Tijdens het herstel treedt geen verder kwalificatieverlies op."
+  ],
+  "Highlight a contract": [
+    "Mettre un contrat en évidence",
+    "Làm nổi bật hợp đồng",
+    "Contract uitlichten"
+  ],
+  "Intermediate contract": [
+    "Contrat intermédiaire",
+    "Hợp đồng trung gian",
+    "Tussencontract"
+  ],
+  "Public-service priority": [
+    "Priorité au service public",
+    "Ưu tiên dịch vụ công",
+    "Voorrang publieke dienst"
+  ],
+  "Service in period 1": [
+    "Service à la période 1",
+    "Dịch vụ kỳ 1",
+    "Dienst in periode 1"
+  ],
+  "Service in period 9": [
+    "Service à la période 9",
+    "Dịch vụ kỳ 9",
+    "Dienst in periode 9"
+  ],
+  "Periods represent stages of review and recovery. Their length is not mapped to calendar years.": [
+    "Les périodes représentent les étapes de réexamen et de rétablissement. Leur durée ne correspond pas à des années civiles.",
+    "Các kỳ biểu thị giai đoạn đánh giá lại và phục hồi. Độ dài kỳ không quy đổi thành năm dương lịch.",
+    "Perioden staan voor fasen van hertoetsing en herstel. Hun duur komt niet overeen met kalenderjaren."
+  ],
+  "Observed data": [
+    "Données observées",
+    "Dữ liệu quan sát",
+    "Waargenomen gegevens"
+  ],
+  "The European observations behind the weights.": [
+    "Les données européennes à l’origine des poids.",
+    "Dữ liệu châu Âu làm cơ sở cho trọng số.",
+    "Europese gegevens achter de gewichten."
+  ],
+  "Enterprise AI adoption in 2024, for firms with 10–49 employees.": [
+    "Adoption de l’IA en 2024 dans les entreprises de 10 à 49 salariés.",
+    "Mức ứng dụng AI năm 2024 tại doanh nghiệp có 10–49 nhân viên.",
+    "AI-gebruik in 2024 bij bedrijven met 10–49 werknemers."
+  ],
+  "Download country data": [
+    "Télécharger les données par pays",
+    "Tải dữ liệu quốc gia",
+    "Landgegevens downloaden"
+  ],
+  "Search countries": [
+    "Chercher un pays",
+    "Tìm quốc gia",
+    "Landen zoeken"
+  ],
+  "Find a country": [
+    "Rechercher un pays",
+    "Tìm một quốc gia",
+    "Zoek een land"
+  ],
+  "Sort countries": [
+    "Trier les pays",
+    "Sắp xếp quốc gia",
+    "Landen sorteren"
+  ],
+  "AI adoption: high to low": [
+    "Adoption de l’IA décroissante",
+    "Ứng dụng AI giảm dần",
+    "AI-gebruik van hoog naar laag"
+  ],
+  "Country name": [
+    "Nom du pays",
+    "Tên quốc gia",
+    "Landnaam"
+  ],
+  "Country selection": [
+    "Sélection de pays",
+    "Chọn quốc gia",
+    "Landkeuze"
+  ],
+  "All EU27": [
+    "Toute l’UE-27",
+    "Toàn bộ EU27",
+    "Alle EU27-landen"
+  ],
+  "France · Germany · Belgium": [
+    "France · Allemagne · Belgique",
+    "Pháp · Đức · Bỉ",
+    "Frankrijk · Duitsland · België"
+  ],
+  "27 countries": [
+    "27 pays",
+    "27 quốc gia",
+    "27 landen"
+  ],
+  "Country": [
+    "Pays",
+    "Quốc gia",
+    "Land"
+  ],
+  "Enterprises using AI": [
+    "Entreprises utilisant l’IA",
+    "Doanh nghiệp dùng AI",
+    "Bedrijven met AI"
+  ],
+  "Normalized service weight": [
+    "Poids de service normalisé",
+    "Trọng số dịch vụ chuẩn hóa",
+    "Genormaliseerd dienstgewicht"
+  ],
+  "No matching countries. Try a country name or its two-letter code.": [
+    "Aucun pays trouvé. Essayez son nom ou son code à deux lettres.",
+    "Không tìm thấy quốc gia. Thử tên hoặc mã hai chữ cái.",
+    "Geen landen gevonden. Probeer een landnaam of tweelettercode."
+  ],
+  "A country's service weight is its adoption percentage divided by the sum of the 27 retained percentages. The weights express the study's exposure priorities; they are not national investment allocations.": [
+    "Le poids de chaque pays est son taux d’adoption divisé par la somme des 27 taux. Ces poids expriment les priorités d’exposition de l’étude. Ils ne constituent pas des allocations nationales d’investissement.",
+    "Trọng số dịch vụ của một nước bằng tỷ lệ ứng dụng chia cho tổng 27 tỷ lệ. Trọng số biểu thị ưu tiên theo mức tiếp xúc trong nghiên cứu, không phải phân bổ đầu tư quốc gia.",
+    "Het dienstgewicht is het gebruikspercentage van een land gedeeld door de som van de 27 percentages. De gewichten geven blootstellingsprioriteiten van de studie weer, geen nationale investeringsverdeling."
+  ],
+  "About the research": [
+    "À propos de l’étude",
+    "Về nghiên cứu",
+    "Over het onderzoek"
+  ],
+  "From institutional rules to investment incentives.": [
+    "Des règles institutionnelles aux incitations à investir.",
+    "Từ quy tắc thể chế đến động lực đầu tư.",
+    "Van institutionele regels naar investeringsprikkels."
+  ],
+  "This companion presents research by Kim Phuc Tran on public AI investment. The model connects private participation, public grants, enforceable review access and limited institutional capacity.": [
+    "Cette étude de Kim Phuc Tran sur l’investissement public en IA relie participation privée, subventions, droit contraignant au réexamen et capacité institutionnelle limitée.",
+    "Công cụ này trình bày nghiên cứu của Kim Phuc Tran về đầu tư công vào AI. Mô hình kết nối sự tham gia tư nhân, trợ cấp công, quyền được đánh giá lại có tính ràng buộc và năng lực thể chế có hạn.",
+    "Dit onderzoek van Kim Phuc Tran naar publieke AI-investeringen verbindt private deelname, subsidies, afdwingbare hertoetsing en beperkte institutionele capaciteit."
+  ],
+  "Reading these results": [
+    "Interpréter les résultats",
+    "Đọc kết quả",
+    "Resultaten interpreteren"
+  ],
+  "Country observations come from Eurostat. Investment costs, private returns, review success and qualification losses are specified model inputs. The plots reproduce the saved calculations, while the two-project experiment evaluates its stated analytical formula.": [
+    "Les observations nationales viennent d’Eurostat. Coûts, rendements privés, réussite du réexamen et pertes de qualification sont des paramètres du modèle. Les graphiques reproduisent les calculs enregistrés. L’expérience à deux projets évalue sa formule analytique.",
+    "Dữ liệu quốc gia từ Eurostat. Chi phí đầu tư, lợi suất tư nhân, đánh giá lại thành công và mất tư cách đủ điều kiện là đầu vào mô hình. Đồ thị tái hiện phép tính đã lưu, còn thí nghiệm hai dự án tính theo công thức giải tích đã nêu.",
+    "De landgegevens komen van Eurostat. Investeringskosten, private rendementen, toetssucces en kwalificatieverlies zijn modelinvoer. De grafieken tonen opgeslagen berekeningen. Het experiment met twee projecten evalueert de beschreven analytische formule."
+  ],
+  "Eurostat source": [
+    "Source Eurostat",
+    "Nguồn Eurostat",
+    "Eurostat-bron"
+  ],
+  "Fixed replication version": [
+    "Version fixe de réplication",
+    "Phiên bản tái lập cố định",
+    "Vaste replicatieversie"
+  ],
+  "Methods & verification": [
+    "Méthodes et vérification",
+    "Phương pháp và kiểm chứng",
+    "Methoden en verificatie"
+  ],
+  "Kim Phuc Tran · AI Investment & Governance": [
+    "Kim Phuc Tran · Investissement et gouvernance de l’IA",
+    "Kim Phuc Tran · Đầu tư và quản trị AI",
+    "Kim Phuc Tran · AI-investeringen en bestuur"
+  ],
+  "Research, code and data · Version 2.0": [
+    "Recherche, code et données · Version 2.0",
+    "Nghiên cứu, mã nguồn và dữ liệu · Phiên bản 2.0",
+    "Onderzoek, code en gegevens · Versie 2.0"
+  ],
+  "The research data could not be loaded. Keep the data folder beside this page, or download the complete demo from the repository.": [
+    "Données indisponibles. Conservez le dossier de données à côté de cette page ou téléchargez la démonstration complète.",
+    "Không tải được dữ liệu. Giữ thư mục dữ liệu cạnh trang này hoặc tải bản mô phỏng đầy đủ từ kho.",
+    "Gegevens niet geladen. Bewaar de gegevensmap naast deze pagina of download de volledige demo uit de repository."
+  ],
+  "Private returns are reassigned across the exposure-weight ranking.": [
+    "Les rendements privés sont redistribués dans le classement des poids d’exposition.",
+    "Lợi suất tư nhân được phân lại theo thứ hạng trọng số tiếp xúc.",
+    "Private rendementen worden herverdeeld over de rangorde van blootstellingsgewichten."
+  ],
+  "Private returns increase with exposure weights. Review success also affects priority.": [
+    "Les rendements privés augmentent avec l’exposition. La réussite du réexamen influence aussi la priorité.",
+    "Lợi suất tư nhân tăng theo trọng số tiếp xúc. Xác suất đánh giá lại thành công cũng ảnh hưởng đến ưu tiên.",
+    "Private rendementen stijgen met de blootstellingsgewichten. Toetssucces beïnvloedt ook de prioriteit."
+  ],
+  "{0}; public budget {1}; qualified service {2}": [
+    "{0} · budget public {1} · service qualifié {2}",
+    "{0} · ngân sách công {1} · dịch vụ đủ điều kiện {2}",
+    "{0} · overheidsbudget {1} · gekwalificeerde dienst {2}"
+  ],
+  "Here the minimum-grant contract also attains public-service priority. The funding positions therefore coincide. Return alignment is measured before review-success adjustments.": [
+    "Le contrat minimal donne aussi priorité au service public. Les niveaux de financement coïncident. L’alignement est mesuré avant correction du succès des réexamens.",
+    "Hợp đồng trợ cấp tối thiểu cũng đạt ưu tiên dịch vụ công nên các mức tài trợ trùng nhau. Sự đồng chiều lợi suất được đo trước điều chỉnh theo kết quả đánh giá lại.",
+    "Het minimale contract bereikt ook voorrang voor publieke diensten. De financieringsniveaus vallen samen. Rendementsafstemming wordt vóór correctie voor toetssucces gemeten."
+  ],
+  "At {0} review slots, public-service priority requires {1} more in capital grants than the minimum-grant contract. {2}": [
+    "Pour {0} créneaux, la priorité au service public exige {1} de subventions supplémentaires par rapport au minimum. {2}",
+    "Với {0} lượt đánh giá lại, ưu tiên dịch vụ công cần thêm {1} trợ cấp vốn so với hợp đồng tối thiểu. {2}",
+    "Bij {0} toetsingsplaatsen vergt voorrang voor publieke diensten {1} meer kapitaalsubsidie dan het minimale contract. {2}"
+  ],
+  "This selection uses the minimum grant needed to finance all 27 projects.": [
+    "Ce choix finance les 27 projets au minimum requis.",
+    "Lựa chọn này dùng trợ cấp tối thiểu để tài trợ cả 27 dự án.",
+    "Deze keuze financiert alle 27 projecten met de minimale subsidie."
+  ],
+  "This selection supplies the grant needed to preserve public-service priority.": [
+    "Ce choix maintient la priorité au service public.",
+    "Lựa chọn này cấp đủ trợ cấp để giữ ưu tiên dịch vụ công.",
+    "Deze keuze biedt de subsidie die publieke diensten voorrang geeft."
+  ],
+  "The selected contract uses part of that financing range to increase qualified service.": [
+    "Le contrat utilise une partie de cette marge pour accroître le service qualifié.",
+    "Hợp đồng dùng một phần dư địa tài trợ để tăng dịch vụ đủ điều kiện.",
+    "Het contract gebruikt een deel van die ruimte om de gekwalificeerde dienst te vergroten."
+  ],
+  "Public budget and qualified service": [
+    "Budget public et service qualifié",
+    "Ngân sách công và dịch vụ đủ điều kiện",
+    "Overheidsbudget en gekwalificeerde dienst"
+  ],
+  "{0}. Selected {1} reviews, public budget {2}, qualified service {3}.": [
+    "{0}. Réexamens sélectionnés {1}, budget public {2}, service qualifié {3}.",
+    "{0}. Chọn {1} lượt đánh giá lại, ngân sách công {2}, dịch vụ đủ điều kiện {3}.",
+    "{0}. Keuze van {1} hertoetsingen, overheidsbudget {2}, gekwalificeerde dienst {3}."
+  ],
+  "Public budget · model units": [
+    "Budget public · unités du modèle",
+    "Ngân sách công · đơn vị mô hình",
+    "Overheidsbudget · modeleenheden"
+  ],
+  "{0} slots; funding position {1}; budget {2}; service {3}": [
+    "{0} créneaux · financement {1} · budget {2} · service {3}",
+    "{0} lượt · mức tài trợ {1} · ngân sách {2} · dịch vụ {3}",
+    "{0} plaatsen · financieringsniveau {1} · budget {2} · dienst {3}"
+  ],
+  "{0}; selected {1} slots, budget {2}, service {3}": [
+    "{0} · {1} créneaux, budget {2}, service {3}",
+    "{0} · chọn {1} lượt, ngân sách {2}, dịch vụ {3}",
+    "{0} · {1} plaatsen, budget {2}, dienst {3}"
+  ],
+  "{0} surplus for each project; committed service {1}": [
+    "Surplus de {0} par projet · service garanti {1}",
+    "Thặng dư {0} mỗi dự án · dịch vụ cam kết {1}",
+    "{0} overschot per project · toegezegde dienst {1}"
+  ],
+  "Qualified service during recovery": [
+    "Service qualifié pendant le rétablissement",
+    "Dịch vụ đủ điều kiện khi phục hồi",
+    "Gekwalificeerde dienst tijdens herstel"
+  ],
+  "Nine model periods and three review slots. Highlighted {0}, budget {1}.": [
+    "Neuf périodes et trois créneaux. Sélection de {0}, budget {1}.",
+    "Chín kỳ và ba lượt đánh giá lại. Chọn {0}, ngân sách {1}.",
+    "Negen perioden en drie toetsingen. Uitgelicht {0}, budget {1}."
+  ],
+  "Recovery period": [
+    "Période de rétablissement",
+    "Kỳ phục hồi",
+    "Herstelperiode"
+  ],
+  "{0}; period {1}; service {2}": [
+    "{0} · période {1} · service {2}",
+    "{0} · kỳ {1} · dịch vụ {2}",
+    "{0} · periode {1} · dienst {2}"
+  ],
+  "Service over nine recovery periods. Highlighted {0} with budget {1}.": [
+    "Service sur neuf périodes de rétablissement. Sélection de {0}, budget {1}.",
+    "Dịch vụ trong chín kỳ phục hồi. Chọn {0} với ngân sách {1}.",
+    "Dienst over negen herstelperioden. Uitgelicht {0} met budget {1}."
+  ],
+  "{0}% of total service weight": [
+    "{0} % du poids total du service",
+    "{0}% tổng trọng số dịch vụ",
+    "{0}% van totaal dienstgewicht"
+  ],
+  "AI adoption": [
+    "Adoption de l’IA",
+    "Ứng dụng AI",
+    "AI-gebruik"
+  ],
+  "1 country": [
+    "1 pays",
+    "1 quốc gia",
+    "1 land"
+  ],
+  "{0} countries": [
+    "{0} pays",
+    "{0} quốc gia",
+    "{0} landen"
+  ],
+  "France, Germany and Belgium": [
+    "France, Allemagne et Belgique",
+    "Pháp, Đức và Bỉ",
+    "Frankrijk, Duitsland en België"
+  ],
+  "filtered": [
+    "filtré",
+    "đã lọc",
+    "gefilterd"
+  ],
+  "EU27": [
+    "UE-27",
+    "EU27",
+    "EU27"
+  ],
+  "{0} · {1}": [
+    "{0} · {1}",
+    "{0} · {1}",
+    "{0} · {1}"
+  ],
+  "Austria": [
+    "Autriche",
+    "Áo",
+    "Oostenrijk"
+  ],
+  "Belgium": [
+    "Belgique",
+    "Bỉ",
+    "België"
+  ],
+  "Bulgaria": [
+    "Bulgarie",
+    "Bulgaria",
+    "Bulgarije"
+  ],
+  "Croatia": [
+    "Croatie",
+    "Croatia",
+    "Kroatië"
+  ],
+  "Cyprus": [
+    "Chypre",
+    "Síp",
+    "Cyprus"
+  ],
+  "Czechia": [
+    "Tchéquie",
+    "Séc",
+    "Tsjechië"
+  ],
+  "Denmark": [
+    "Danemark",
+    "Đan Mạch",
+    "Denemarken"
+  ],
+  "Estonia": [
+    "Estonie",
+    "Estonia",
+    "Estland"
+  ],
+  "Finland": [
+    "Finlande",
+    "Phần Lan",
+    "Finland"
+  ],
+  "France": [
+    "France",
+    "Pháp",
+    "Frankrijk"
+  ],
+  "Germany": [
+    "Allemagne",
+    "Đức",
+    "Duitsland"
+  ],
+  "Greece": [
+    "Grèce",
+    "Hy Lạp",
+    "Griekenland"
+  ],
+  "Hungary": [
+    "Hongrie",
+    "Hungary",
+    "Hongarije"
+  ],
+  "Ireland": [
+    "Irlande",
+    "Ireland",
+    "Ierland"
+  ],
+  "Italy": [
+    "Italie",
+    "Ý",
+    "Italië"
+  ],
+  "Latvia": [
+    "Lettonie",
+    "Latvia",
+    "Letland"
+  ],
+  "Lithuania": [
+    "Lituanie",
+    "Litva",
+    "Litouwen"
+  ],
+  "Luxembourg": [
+    "Luxembourg",
+    "Luxembourg",
+    "Luxemburg"
+  ],
+  "Malta": [
+    "Malte",
+    "Malta",
+    "Malta"
+  ],
+  "Netherlands": [
+    "Pays-Bas",
+    "Hà Lan",
+    "Nederland"
+  ],
+  "Poland": [
+    "Pologne",
+    "Ba Lan",
+    "Polen"
+  ],
+  "Portugal": [
+    "Portugal",
+    "Bồ Đào Nha",
+    "Portugal"
+  ],
+  "Romania": [
+    "Roumanie",
+    "Romania",
+    "Roemenië"
+  ],
+  "Slovakia": [
+    "Slovaquie",
+    "Slovakia",
+    "Slowakije"
+  ],
+  "Slovenia": [
+    "Slovénie",
+    "Slovenia",
+    "Slovenië"
+  ],
+  "Spain": [
+    "Espagne",
+    "Tây Ban Nha",
+    "Spanje"
+  ],
+  "Sweden": [
+    "Suède",
+    "Thụy Điển",
+    "Zweden"
+  ],
+  "1 slots": [
+    "1 place",
+    "1 lượt",
+    "1 plaats"
+  ],
+  "{0} slots": [
+    "{0} places",
+    "{0} lượt",
+    "{0} plaatsen"
+  ]
+};
+  const languages = ['en','fr','vi','nl'];
+  const storageKey = 'kpt-lab-language';
+  const requested = new URLSearchParams(location.search).get('lang');
+  let saved;
+  try { saved = localStorage.getItem(storageKey); } catch {}
+  let language = [requested, saved, 'en'].find(key => languages.includes(key));
+  const style = document.createElement('style');
+  style.textContent = `
+  #lab-languages {display:flex;align-items:center;justify-content:flex-end;gap:8px;
+    color:#14354a;background:#edf5f5;padding:6px clamp(12px,4vw,70px);border-bottom:1px solid #d5e6e6;
+    font:600 14px/1.45 system-ui,sans-serif;letter-spacing:normal;text-transform:none}
+  #lab-languages select {box-sizing:border-box;appearance:auto;width:auto;height:auto;min-width:0;
+    max-width:57vw;min-height:34px;font:inherit;color:#12344a;background:white;
+    margin:0;padding:4px 10px;border:1px solid #88abab;border-radius:6px;cursor:pointer}
+  #lab-languages select:focus-visible {outline:3px solid #008579;outline-offset:1px}
+  html:where(:not(:lang(en))) :is(h1,h2,h3,p,label,button,summary,th,td,a,span) {overflow-wrap:anywhere}
+  html:where(:not(:lang(en))) select {max-width:100%}
+  `;
+  document.head.append(style);
+  const bar = document.createElement('div');
+  bar.id = 'lab-languages';
+  bar.innerHTML = '<label for="lab-lang"></label><select id="lab-lang"><option lang="en" value="en">English</option><option lang="fr" value="fr">Français</option><option lang="vi" value="vi">Tiếng Việt</option><option lang="nl" value="nl">Nederlands</option></select>';
+  const picker = bar.lastElementChild;
+  document.body.prepend(bar);
+
+  // Numbered slots hold changing measurements and nested labels in live output.
+  const patterns = Object.keys(entries).filter(k=>k.includes('{0}')).map(k=>{
+    const re = k.split(/\{\d+\}/).map(s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('(.+?)');
+    return [new RegExp('^'+re+'$'), entries[k]];
+  });
+  function translate(s) {
+    if (language === 'en' || !/[a-zA-Z]/.test(s)) return s;
+    const i = languages.indexOf(language)-1;
+    if (Object.hasOwn(entries,s)) return entries[s][i];
+    for (const [pattern, values] of patterns) {
+      const match = pattern.exec(s);
+      if (match) return values[i].replace(/\{(\d+)\}/g, (_,n)=>translate(match[1+Number(n)]));
+    }
+    return s;
+  }
+  window.labCountryName = translate;
+  const sources = new WeakMap();
+  function update(node,attr) {
+    const value = attr ? node.getAttribute(attr) : node.data;
+    if (!value || !/[a-zA-Z]/.test(value)) return;
+    if (!sources.has(node)) sources.set(node,{});
+    const memory = sources.get(node);
+    const original = memory[attr]?.last === value ? memory[attr].source : value;
+    const s = original.trim().replace(/\s+/g,' ');
+    const t = translate(s);
+    const last = t===s ? original : original.replace(/\S[\s\S]*\S|\S/,()=>t);
+    memory[attr] = {last,source:original};
+    if (value !== last) {
+      if (attr) node.setAttribute(attr,last);
+      else {
+        const owner = node.parentElement;
+        if (owner?.tagName==='OPTION' && !owner.hasAttribute('value')) owner.value=owner.value;
+        node.data=last;
+      }
+    }
+  }
+  const attrs = ['title','alt','placeholder','aria-label','aria-valuetext','content'];
+  function localize(node) {
+    if (node===bar || /^(SCRIPT|STYLE|NOSCRIPT|CODE|PRE)$/.test(node.tagName)) return;
+    if (node.nodeType===3) update(node,'');
+    if (node.nodeType!==1) return;
+    for (const attr of attrs) if (node.hasAttribute(attr)) update(node,attr);
+    for (const child of node.childNodes) localize(child);
+  }
+  const observer = new MutationObserver(records=>{
+    observer.disconnect();
+    for (const change of records) {
+      if (change.type==='childList') for (const child of change.addedNodes) localize(child);
+      else localize(change.target);
+    }
+    observe();
+  });
+  function observe() {
+    observer.observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributeFilter:attrs});
+  }
+  function apply() {
+    observer.disconnect();
+    document.documentElement.lang = picker.value = language;
+    bar.firstChild.textContent = ['Language','Langue','Ngôn ngữ','Taal'][languages.indexOf(language)];
+    localize(document.documentElement);
+    observe();
+    window.dispatchEvent(new Event('resize'));
+    document.getElementById('country-search')?.dispatchEvent(new Event('input'));
+  }
+  picker.addEventListener('change',()=>{
+    language = picker.value;
+    try { localStorage.setItem(storageKey,language); } catch {}
+    try {
+      const url = new URL(location.href);
+      url.searchParams.set('lang',language);
+      history.replaceState(history.state,'',url);
+    } catch {}
+    apply();
+  });
+  apply();
+})();
+</script>
 </body>
 </html>

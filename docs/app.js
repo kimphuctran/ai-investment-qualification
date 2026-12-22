@@ -143,8 +143,9 @@
   }
 
   function renderCountries() {
+    const localName = name => window.labCountryName?.(name) ?? name;
     const term=$("country-search").value.trim().toLocaleLowerCase(),sort=$("country-sort").value;
-    const rows=data.countries.filter(c=>(!state.focusOnly||FOCUS.has(c.country_code))&&(!term||c.country.toLocaleLowerCase().includes(term)||c.country_code.toLowerCase().includes(term))).sort((a,b)=>sort==="name"?a.country.localeCompare(b.country):Number(b.adoption_2024_percent)-Number(a.adoption_2024_percent));
+    const rows=data.countries.filter(c=>(!state.focusOnly||FOCUS.has(c.country_code))&&(!term||localName(c.country).toLocaleLowerCase().includes(term)||c.country.toLocaleLowerCase().includes(term)||c.country_code.toLowerCase().includes(term))).sort((a,b)=>sort==="name"?localName(a.country).localeCompare(localName(b.country),document.documentElement.lang):Number(b.adoption_2024_percent)-Number(a.adoption_2024_percent));
     const maxRate=Math.max(...data.countries.map(c=>Number(c.adoption_2024_percent)));
     $("country-rows").innerHTML=rows.map(c=>`<tr class="${FOCUS.has(c.country_code)?"focus-country":""}"><td class="country-name-cell"><span class="country-code">${escape(c.country_code)}</span>${escape(c.country)}</td><td class="rate-cell"><div class="country-rate"><div class="country-bar-track" aria-hidden="true"><div class="country-bar-fill" style="width:${100*Number(c.adoption_2024_percent)/maxRate}%"></div></div><span>${format(c.adoption_2024_percent,2)}%</span></div></td><td class="weight-cell">${format(Number(c.service_weight)*100,2)}%</td></tr>`).join("");
     $("country-count").textContent=`${rows.length} ${rows.length===1?"country":"countries"}${state.focusOnly?" · France, Germany and Belgium":" · EU27"}${term?" · filtered":""}`;
