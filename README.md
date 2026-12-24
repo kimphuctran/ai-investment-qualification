@@ -1,5 +1,7 @@
 # AI investment and commitment
 
+**English** · [Français](README.fr.md) · [Nederlands](README.nl.md) · [Tiếng Việt](README.vi.md)
+
 Interactive research companion and reproducibility code by **Kim Phuc Tran**.
 
 The study examines how public grants, private co-financing, enforceable review
